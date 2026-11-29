@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>35,784</h3><sub>open sales jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>33,593</h3><sub>open sales jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-29 16:19 UTC</sub>
+<sub>Snapshot 2026-11-29 20:18 UTC</sub>
 
 </div>
 
@@ -50,20 +50,21 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 
 ## Open jobs
 
-**35,784 open sales jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 16:19 UTC.** Apply links go to the employer's career page or hiring system.
+**33,593 open sales jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 20:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Children's Center Sales Staff - Winter 26-27 | alterra | Sandpoint, ID |  | 2026-11-29 | [Apply](https://alterra.wd1.myworkdayjobs.com/en-US/schweitzer/job/Sandpoint-ID/Children-s-Center-Sales-Staff---Winter-26-27_JR137078) |
+| Sales Manager | fortisfiresafety | Boynton Beach, FL |  | 2026-11-29 | [Apply](https://job-boards.greenhouse.io/fortisfiresafety/jobs/4486546009) |
+| Sales Development Representative | clera | San Francisco |  | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/Clera/b202e10f-66ed-428b-8eac-2f5c77b11ffb) |
+| Account Executive | clera | San Francisco |  | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/Clera/f63c9bef-2b2b-4e98-9ea1-c8b36a4cc51c) |
 | Sales Assistant | clearchanneloutdoor | Boston, MA (Stoneham) |  | 2026-11-29 | [Apply](https://clearchanneloutdoor.wd5.myworkdayjobs.com/en-US/cco/job/Boston-MA-Stoneham/Sales-Assistant_Req24231) |
 | Account Executive | clearchanneloutdoor | Tampa, FL (Clearwater) |  | 2026-11-29 | [Apply](https://clearchanneloutdoor.wd5.myworkdayjobs.com/en-US/cco/job/Tampa-FL-Clearwater/Account-Executive_Req24228) |
 | Founding Account Executive | Trajectory | San Francisco |  | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/trajectory/40fe1296-7b6d-4968-ac6c-5116ecd05383) |
 | Account Executive | MicroStrategy | Chicago, ILLINOIS, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/MicroStrategy1/744000164135909) |
 | Account Executive | MicroStrategy | Charlotte, North Carolina, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/MicroStrategy1/744000164135999) |
 | Head of Sales | clera | San Francisco | $175k-225k/yr | 2026-11-28 | [Apply](https://jobs.ashbyhq.com/Clera/bdea23de-2841-4e63-93bf-7fb288c02331) |
-| Salesperson | advanceauto | 2741 N Highway 17, Mt Pleasant, SC 29466 |  | 2026-11-28 | [Apply](https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/2741-N-Highway-17-Mt-Pleasant-SC-29466/Salesperson_R-0620929) |
-| Salesperson | advanceauto | 2741 N Highway 17, Mt Pleasant, SC 29466 |  | 2026-11-28 | [Apply](https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/2741-N-Highway-17-Mt-Pleasant-SC-29466/Salesperson_R-0620927) |
-| Salesperson | advanceauto | 3145 NW 7th St, Miami, FL 33125 |  | 2026-11-28 | [Apply](https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/3145-NW-7th-St-Miami-FL--33125/Salesperson_R-0620969) |
 | Premium Experience Sales Manager | alterra | Olympic Valley, CA |  | 2026-11-28 | [Apply](https://alterra.wd1.myworkdayjobs.com/en-US/palisadestahoe/job/Olympic-Valley-CA/Premium-Experience-Sales-Manager_JR137074) |
 | Vice President, Sales & Service / New Stadium Project | asmglobal | Remote, USA |  | 2026-11-28 | [Apply](https://asmglobal.wd1.myworkdayjobs.com/en-US/careers/job/Remote-USA/Vice-President--Sales---Service---New-Stadium-Project_R100126771) |
 | Head of Revenue Operations | candidhealth | San Francisco |  | 2026-11-28 | [Apply](https://jobs.ashbyhq.com/candidhealth/a711b2df-49ea-4f6e-8a1d-7bac15f83f06) |
@@ -84,15 +85,12 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Salesperson - Carson Honda | SonicAutomotive | Carson, CA, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/SonicAutomotive/744000164094739) |
 | Senior Solutions Architect — Enterprise AI Infrastructure | mirantis | Raleigh, NC, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/mirantis/744000164095679) |
 | Account Executive | MicroStrategy | Chicago, ILLINOIS, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/MicroStrategy1/744000164097509) |
-| Enterprise Account Executive | pelmorex | Remote US |  | 2026-11-27 | [Apply](https://jobs.lever.co/pelmorex/a3209203-944f-4b96-8e3d-b425462ffb2a) |
 | Solutions Engineer II, Healthcare (C1 - B2B) | clear | New York, New York, United States |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/clear/jobs/8421576) |
 | Membership Sales Ambassador Full Time | bjswholesaleclub | North Bergen, NJ #0190 |  | 2026-11-27 | [Apply](https://bjswholesaleclub.wd1.myworkdayjobs.com/en-US/bjscareers/job/North-Bergen-NJ-0190/Membership-Sales-Ambassador-Full-Time_R263796) |
 | Manager In Training/Sales Representative | texascartitleandpaydayloanservicesinc | Lubbock, TX |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/texascartitleandpaydayloanservicesinc/jobs/8420974) |
 | Senior Solutions Architect — Enterprise AI Infrastructure | mirantis | Austin, TX, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/mirantis/744000164078123) |
 | Senior Director, Media Solutions & Strategy | EMARKETER | New York, New York, United States |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/emarketer/jobs/6268811004) |
 | Business Development Manager - North America | Flagright | San Francisco, USA | $140k-160k/yr | 2026-11-27 | [Apply](https://jobs.ashbyhq.com/flagright.com/86609a83-8a6e-44a5-9c0c-6d545c3a4ecd) |
-| Business Development Representative | clera | Chicago | $70k/yr | 2026-11-27 | [Apply](https://jobs.ashbyhq.com/Clera/2a88f09c-51fd-4072-8836-faafc6cf5ad6) |
-| Founding Account Executive | clera | San Francisco | $110k-150k/yr | 2026-11-27 | [Apply](https://jobs.ashbyhq.com/Clera/fc38bcbc-f01c-4593-b1cf-6a5f526f748d) |
 | Automotive Service, Sales & Management Opportunities | aaamidatlantic | 2 Locations |  | 2026-11-27 | [Apply](https://aaamidatlantic.wd5.myworkdayjobs.com/en-US/external_career_ase/job/Fairfax-VA-22031/Automotive-Service--Sales---Management-Opportunities_44370-1) |
 | Business Development Representative | reachdesk | Stamford, Connecticut, United States |  | 2026-11-27 | [Apply](https://job-boards.eu.greenhouse.io/reachdesk/jobs/5052815101) |
 | Enterprise Sales Account Executive, SLED (Mid-Atlantic) | Sectigo | Baltimore, MD, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/Sectigo/3743990017112156) |
@@ -117,6 +115,8 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Executive Team Leader Food & Beverage Sales (Assistant Manager Food & Beverage)... | Target | 22832 US Highway 281 N, San Antonio,TX 78258-7430 |  | 2026-11-27 | [Apply](https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/22832-US-Highway-281-N-San-AntonioTX-78258-7430/Executive-Team-Leader-Food---Beverage-Sales--Assistant-Manager-Food---Beverage---San-Antonio-TX_R0000481993) |
 | Digital Sales Specialist | abb | 2 Locations |  | 2026-11-27 | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Remote-Arizona-United-States-of-America/Digital-Sales-Specialist_JR00053423) |
 | Technical Sales Specialist - Material Handling | abb | 2 Locations |  | 2026-11-27 | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-UT-Salt-Lake-City/Technical-Sales-Specialist---Material-Handling_JR00053424) |
+| Manager, Sales Development (4064) | GBG | New York, New York, US |  | 2026-11-26 | [Apply](https://apply.workable.com/j/A51A91E12D) |
+| Industrial Sales | Mercer Zimmerman | Overland Park, KS, US |  | 2026-11-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=36cc7e50-e603-4471-859f-705189c3b169&ccId=19000101_000001&jobId=563821&lang=en_US&source=CC2) |
 | SAP Edge: Pre-Sales Solution Architect | accenture |  |  | 2026-11-26 | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Dallas-5205-N-OConnor-Las-Colinas-Corp/SAP-Edge--Pre-Sales-Solution-Architect_R00346415) |
 | Remote Inside Sales Associate (Insurance Tech Startup) | Jerry | Raleigh, North Carolina | $19-21/hr | 2026-11-26 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/8840066f-1f0c-49df-b181-87cefe2512a9) |
 | Sales Manager, Small Fleet Sales | bpinternational | United States of America - Illinois - Chicago |  | 2026-11-26 | [Apply](https://bpinternational.wd3.myworkdayjobs.com/en-US/bpcareers/job/United-States-of-America---Illinois---Chicago/Sales-Manager--Small-Fleet-Sales_RQ118477) |
@@ -157,6 +157,9 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Sr. Director, Partnership Sales / Big League Utah | asmglobal | Salt Lake City, UT |  | 2026-11-26 | [Apply](https://asmglobal.wd1.myworkdayjobs.com/en-US/careers/job/Salt-Lake-City-UT/Sr-Director--Partnership-Sales---Big-League-Utah_R100126764-1) |
 | Sr. Premium Sales Representative / Univ. of Florida | asmglobal | Gainesville, FL |  | 2026-11-26 | [Apply](https://asmglobal.wd1.myworkdayjobs.com/en-US/careers/job/Gainesville-FL/Sr-Premium-Sales-Representative---Univ-of-Florida_R100126766) |
 | Named Account Executive, State Government (NY) | Salesforce | 2 Locations |  | 2026-11-26 | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Named-Account-Executive--State-Government--NY-_JR369335) |
+| Director of Sales | Trimlite LLC | Puyallup, WA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693371) |
+| Sr. Account Executive | Izea Worldwide Inc | Los Angeles, CA or Chicago (land), IL |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4687713) |
+| Account Executive | Izea Worldwide Inc | Chicago, IL or Los Angeles, CA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4687679) |
 | Commercial Sales Representative | Berger Transfer & Storage | Roseville, MN |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693169) |
 | Product Support Sales - Crushing/Heavy Equipment | Campbell Companies | Boise, ID |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695082) |
 | Professional Sales | Country Supplier LLC | Saint George, UT |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693622) |
@@ -181,6 +184,8 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | B2B Sales Manager, Canada | Inogen | Remote, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/inogen/job/ooB8Afwr) |
 | Inside Sales Representative ( base plus commission) | Hood Distribution | Jacksonville, FL, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/hoodindustries/job/oYZ9Bfwr) |
 | Account Executive | Arbitersports LLC | Remote Worker - N/A |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694163) |
+| Account Executive, Public Safety - Cloudrunner | Genetec | Seattle, Washington, US |  | 2026-11-25 | [Apply](https://apply.workable.com/j/C40EE6E1D5) |
+| Account Executive, Public Safety - Cloudrunner | Genetec | Boston, Massachusetts, US |  | 2026-11-25 | [Apply](https://apply.workable.com/j/7B4258847B) |
 | Partner Sales Manager, MSP | Egnyte | Remote, United States, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/egnyte/job/oY74Afwt) |
 | Account Executive 3, AEC - East | Egnyte | Raleigh, NC, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/egnyte/job/oEL5AfwO) |
 | Account Executive 2, Financial Services - East | Egnyte | Raleigh, NC, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/egnyte/job/oH74Afwc) |
@@ -189,7 +194,7 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Sales Coordinator | Atlas Companies | Brooklyn Park, MN |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693311) |
 | Sales Representative- Entry Level | Bisco Industries | Wallingford, CT, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/biscoindustries/job/oEf9Bfwn) |
 | Sales Representative - Western US Region | Eatery Essentials Inc. | CA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694766) |
-| Entry Level Sales Representative | Butler Machinery Company | Chadron, NE, US |  | 2026-11-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=32fc7bc7-04a1-44c6-9995-3698d2c65cc6&ccId=19000101_000001&jobId=591018&lang=en_US&source=CC2) |
+| Business Traveler (BT) Sales Manager | Makeready LLC | Heathman Hotel, Portland, OR, US |  | 2026-11-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3eee3616-edb4-4d43-8c71-5a633d0d0022&ccId=19000101_000001&jobId=578767&lang=en_US&source=CC2) |
 | Outside Parts Sales Representative | NY Bus Sales LLC | NY |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693144) |
 | Sales Director (Full Time) | The Parkway Senior Living | Blue Springs, MO, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/vitaliastow/job/olh9Bfw6) |
 | Customer Sales Manager | Traffic Tech Inc. | Chattanooga, TN, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/traffictech/job/oF39Bfwc) |
@@ -200,11 +205,6 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | AVP Recreational Marine Sales Manager | Chubb | NC, United States |  | 2026-11-25 | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38884) |
 | Sr. Agency Sales Manager | Chubb | Houston, TX, United States |  | 2026-11-25 | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38838) |
 | Senior Sales Manager, Software | UL Solutions | Chicago, IL, United States |  | 2026-11-25 | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11530) |
-| Sales Executive - Hereditary Cancer Screening - Wichita, KS | Myriad Genetics | Wichita, KS, United States |  | 2026-11-25 | [Apply](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/6359) |
-| Lead Inside Sales Executive - Oracle Health Mid-Market | Oracle | United States |  | 2026-11-25 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351399) |
-| Digital Sales Manager | Sinclair | Rochester, NY, United States |  | 2026-11-25 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17691) |
-| Head of Sales Enablement | DNV | Houston, TX, United States |  | 2026-11-25 | [Apply](https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7762) |
-| Diagnostic Sales Specialist - Tampa, FL | Hologic | Tampa, FL, United States |  | 2026-11-25 | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12883) |
 <!-- JOBS_TABLE_END -->
 
 <details>
