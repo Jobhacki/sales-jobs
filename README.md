@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>37,245</h3><sub>open sales jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-01</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>37,586</h3><sub>open sales jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-01</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-01 12:17 UTC</sub>
+<sub>Snapshot 2026-12-01 16:18 UTC</sub>
 
 </div>
 
@@ -50,16 +50,99 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 
 ## Open jobs
 
-**37,245 open sales jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-01 12:17 UTC.** Apply links go to the employer's career page or hiring system.
+**37,586 open sales jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-01 16:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Salesperson | advanceauto | 241 Washington St, Attleboro, MA 02703 |  | 2026-12-01 | [Apply](https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/241-Washington-St-Attleboro-MA-02703/Salesperson_R-0621232) |
+| Salesperson | advanceauto | 1052 Revere Beach Pkwy, Chelsea, MA 02150 |  | 2026-12-01 | [Apply](https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/1052-Revere-Beach-Pkwy-Chelsea-MA-02150/Salesperson_R-0621233) |
+| Salesperson | advanceauto | 480 Torrence Ave, Calumet City, IL 60409 |  | 2026-12-01 | [Apply](https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/480-Torrence-Ave-Calumet-City-IL-60409/Salesperson_R-0621240) |
+| Sales Manager | yougov | New York, United States of America |  | 2026-12-01 | [Apply](https://yougov.wd103.myworkdayjobs.com/en-US/yougov_external_careers/job/New-York-United-States-of-America/Sales-Manager_JR1141) |
+| Director Business Development - Research and Life Sciences | athenahealth | Boston MA |  | 2026-12-01 | [Apply](https://athenahealth.wd1.myworkdayjobs.com/en-US/external/job/Boston-MA/Director-Business-Development---Research-and-Life-Sciences_R15705-1) |
+| Sales Rep III - PF | bankatfirst | IL - Licolnshire - Half Day Rd |  | 2026-12-01 | [Apply](https://bankatfirst.wd1.myworkdayjobs.com/en-US/ffb/job/IL---Licolnshire---Half-Day-Rd/Sales-Rep-III---PF_R9458) |
+| Account Executive - The McMullin Agency | goosehead | PA - Chadds Ford, The McMullin Agency |  | 2026-12-01 | [Apply](https://goosehead.wd503.myworkdayjobs.com/en-US/careers/job/PA---Chadds-Ford-The-McMullin-Agency/Account-Executive---The-McMullin-Agency_JR102377) |
+| Sales Development Representative | breakthru | 2 Locations |  | 2026-12-01 | [Apply](https://breakthru.wd5.myworkdayjobs.com/en-US/bbg-us/job/Panama-City-Florida/Sales-Development-Representative_R0044726) |
+| Commercial Lines Account Executive | acrisure | 12951 University Ave, Ste 120 Clive, IA 50325 |  | 2026-12-01 | [Apply](https://acrisure.wd1.myworkdayjobs.com/en-US/acrisure/job/12951-University-Ave-Ste-120-Clive-IA-50325/Commercial-Lines-Account-Executive_JR114893) |
+| Customer Sales Lead, WinCo | campbellsoup | USA - ID - Boise |  | 2026-12-01 | [Apply](https://campbellsoup.wd5.myworkdayjobs.com/en-US/externalcareers_globalsite/job/USA---ID---Boise/Customer-Sales-Lead--WinCo_Req-69236) |
+| Business Development Manager - Transmission Lines | acciona | Georgia |  | 2026-12-01 | [Apply](https://acciona.wd3.myworkdayjobs.com/en-US/acciona_employment_channel/job/Georgia/Business-Development-Manager---Transmission-Lines_20103025) |
+| Sales Intern | heidelbergmaterials | Indianapolis, IN |  | 2026-12-01 | [Apply](https://heidelbergmaterials.wd3.myworkdayjobs.com/en-US/global_hm_career_site/job/Indianapolis-IN/Sales-Intern_JR10020363-1) |
+| Field Sales Representative | att | 13 Locations |  | 2026-12-01 | [Apply](https://att.wd1.myworkdayjobs.com/en-US/attgeneral/job/Irving-Texas/Field-Sales-Representative_R-130251) |
+| Field Sales Representative | att | 15 Locations |  | 2026-12-01 | [Apply](https://att.wd1.myworkdayjobs.com/en-US/attgeneral/job/Richardson-Texas/Field-Sales-Representative_R-130253) |
+| General Sales Manager | campingworld | Dover, FL |  | 2026-12-01 | [Apply](https://campingworld.wd5.myworkdayjobs.com/en-US/jobs/job/Dover-FL/General-Sales-Manager_26_08807) |
+| Verizon Business Group: Public Sector - Business Development & Sales Ops Summer... | verizon | Basking Ridge, New Jersey |  | 2026-12-01 | [Apply](https://verizon.wd12.myworkdayjobs.com/en-US/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Business-Group--Public-Sector---Business-Development---Sales-Ops-Summer-2027-Internship_R-1104289) |
+| Business Sales Account Executive - Field Sales | verizon | 2 Locations |  | 2026-12-01 | [Apply](https://verizon.wd12.myworkdayjobs.com/en-US/verizon-careers/job/Durham-North-Carolina/Business-Sales-Account-Executive---Field-Sales_R-1103874-1) |
+| Seasonal Meta Sales Specialist | 2020companies | Longview, TX |  | 2026-12-01 | [Apply](https://2020companies.wd1.myworkdayjobs.com/en-US/external_careers/job/Longview-TX/Seasonal-Meta-Sales-Specialist_REQ_117525) |
+| Chromebook Sales Specialist | 2020companies | Mesquite, TX |  | 2026-12-01 | [Apply](https://2020companies.wd1.myworkdayjobs.com/en-US/external_careers/job/Mesquite-TX/Chromebook-Sales-Specialist_REQ_117533) |
+| Dell Territory Sales Representative | 2020companies | Farmington, AR |  | 2026-12-01 | [Apply](https://2020companies.wd1.myworkdayjobs.com/en-US/external_careers/job/Farmington-AR/Dell-Territory-Sales-Representative_REQ_117534) |
+| Parts Sales Outfitter | basspro | Gainesville, FL |  | 2026-12-01 | [Apply](https://basspro.wd1.myworkdayjobs.com/en-US/careers/job/Gainesville-FL/Parts-Sales-Outfitter_R269000-1) |
+| Electronic Execution Sales Trader, Assistant Vice President or Vice President | Citi | New York New York United States |  | 2026-12-01 | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Electronic-Execution-Sales-Trader--Assistant-Vice-President-or-Vice-President_261013331) |
+| Specialty Sales Team Leader - Whitehall | Target | 3955 E Broad St, Whitehall,OH 43213-1130 |  | 2026-12-01 | [Apply](https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/3955-E-Broad-St-WhitehallOH-43213-1130/Specialty-Sales-Team-Leader---Whitehall_R0000482363) |
+| Executive Team Leader Specialty Sales (Assistant Manager Merchandising and Serv... | Target | 5345 Crossridge Blvd, Indian Land,SC 29707-7892 |  | 2026-12-01 | [Apply](https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/5345-Crossridge-Blvd-Indian-LandSC-29707-7892/Executive-Team-Leader-Specialty-Sales--Assistant-Manager-Merchandising-and-Service----Charlotte--NC_R0000482392-1) |
+| Account Executive | CVS Health | CA - Work from home |  | 2026-12-01 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CA---Work-from-home/Account-Executive_R1078130-1) |
+| Bilingual (Spanish) Senior Lead Account Executive - Global Partner Operations (... | Capital One | 2 Locations |  | 2026-12-01 | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Bilingual--Spanish--Senior-Lead-Account-Executive---Global-Partner-Operations--Remote-Eligible-_R1006697-1) |
+| Commission Sales - Designer Handbags - Downtown Portland | Nordstrom | Portland, OR |  | 2026-12-01 | [Apply](https://nordstrom.wd501.myworkdayjobs.com/en-US/nordstrom_careers/job/Portland-OR/Commission-Sales---Designer-Handbags---Downtown-Portland_R-901670-1) |
+| Seasonal Commission Sales - Kids' Apparel & Shoes - Palo Alto | Nordstrom | Palo Alto, CA |  | 2026-12-01 | [Apply](https://nordstrom.wd501.myworkdayjobs.com/en-US/nordstrom_careers/job/Palo-Alto-CA/Seasonal-Commission-Sales---Kids--Apparel---Shoes---Palo-Alto_R-901671) |
+| Seasonal Beauty Sales - Men's & Women's Fragrance - Shops at Merrick Park | Nordstrom | Coral Gables, FL |  | 2026-12-01 | [Apply](https://nordstrom.wd501.myworkdayjobs.com/en-US/nordstrom_careers/job/Coral-Gables-FL/Seasonal-Beauty-Sales---Men-s---Women-s-Fragrance---Shops-at-Merrick-Park_R-901696) |
+| Account Executive, Commercial - Tampa | zscaler | Remote - Florida, USA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5312523007) |
+| Account Director | vianttechnology | Atlanta, Georgia, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/vianttechnology/jobs/4068929009) |
+| Outside Sales Account Executive | townsquareinteractive | Duluth, MN |  | 2026-12-01 | [Apply](https://careers.townsquareinteractive.com/jobs/?gh_jid=8433371) |
+| Bilingual Strategic Cuisines Account Executive (Vietnamese) - PacNW | Toast | Seattle, WA |  | 2026-12-01 | [Apply](https://careers.toasttab.com/jobs?gh_jid=8433516) |
+| Bilingual Strategic Cuisines Account Executive (Thai) - Central US | Toast | Chicago, IL |  | 2026-12-01 | [Apply](https://careers.toasttab.com/jobs?gh_jid=8433506) |
+| Bilingual Strategic Cuisines Account Executive (Spanish) - Tri-Valley, CA | Toast | Livermore, CA |  | 2026-12-01 | [Apply](https://careers.toasttab.com/jobs?gh_jid=8433510) |
+| Senior Account Executive - Growth | thetradedesk | New York |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/thetradedesk/jobs/5312795007) |
+| Sales Representative | texascartitleandpaydayloanservicesinc | Paris, TX |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/texascartitleandpaydayloanservicesinc/jobs/8433691) |
+| Business Development Executive | spins | Remote |  | 2026-12-01 | [Apply](https://www.spins.com/work-at-spins/?gh_jid=8433562) |
+| Sphere Sales - Summer 2027 Student Associate | sphereentertainment | Las Vegas, NV |  | 2026-12-01 | [Apply](https://www.sphereentertainmentco.com/job/5308475007?gh_jid=5308475007) |
+| Fiber Sales Representative (W2 base + Commission) | remotetcx | Culver City, CA |  | 2026-12-01 | [Apply](https://tucows.com/careers/jobs?gh_jid=8217352003) |
+| Account Executive, Enterprise (Atlanta) | purestorage | Remote, Georgia |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/purestorage/jobs/8430711) |
+| Sales Director, Aspirational Big Bets | onetrust | San Francisco, California |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/onetrust/jobs/8433601) |
+| Enterprise Account Executive | onetrust | Atlanta, Georgia |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/onetrust/jobs/4925212) |
+| Enterprise Account Executive | onetrust | New York, New York |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/onetrust/jobs/8413781) |
+| Residential Sales Advisor | mooreholdingsllc | Ronkonkoma, NY |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/mooreholdingsllc/jobs/4513762009) |
+| Residential Sales Advisor | mooreholdingsllc | Levittown, NY |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/mooreholdingsllc/jobs/4513840009) |
+| Sales Representative | mississippititleloansinc | Starkville, MS |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/mississippititleloansinc/jobs/8433373) |
+| Area Director of Business Development | luminaryhospice | Dallas, Texas; Fort Worth, Texas |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/luminaryhospice/jobs/5497439008) |
+| MidMarket Account Executive | Sectigo | Scottsdale, AZ, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Sectigo/3743990017150946) |
+| Sales Trainee | RedBull | Orlando, FL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164546281) |
+| Sales Trainee | RedBull | Arlington Heights, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164587154) |
+| Account Sales Manager | RedBull | Wallingford, CT, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164591649) |
+| National Vice President, Health Plan Sales | helloheart | Menlo Park, California, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/helloheart/jobs/8966845002) |
+| Multi-Dwelling Unit (MDU) Sales Executive | googlefiber | San Diego, California |  | 2026-12-01 | [Apply](https://fiber.google.com/careers/job/?gh_jid=6275390004) |
+| Direct Sales Representative Lead, Residential | googlefiber | Omaha, Nebraska, United States |  | 2026-12-01 | [Apply](https://fiber.google.com/careers/job/?gh_jid=6275414004) |
+| Manager, Sales Development | five9 | Irving, TX (Hybrid) |  | 2026-12-01 | [Apply](https://www.five9.com/about/careers/job-detail?gh_jid=6275372004) |
+| District Sales Manager (DSM) - Upper Central U.S. | Keenfinity | Fairport, NY, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Keenfinity/744000164560375) |
+| Urology Gynecology Sales Representative | Intuitive | San Antonio, TX, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164590990) |
+| H&M Seasonal Sales Advisor - Hamilton Place | H&M Group | Chattanooga, TN, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/HMGroup/744000164558549) |
+| Manager, SDR | edb | Remote - United States |  | 2026-12-01 | [Apply](https://www.enterprisedb.com/careers/job-openings?gh_jid=8213996003) |
+| Manager, Sales Development | disco | New York City, New York |  | 2026-12-01 | [Apply](https://www.csdisco.com/careers-listing?gh_jid=8956917002) |
+| Manager, Mid-Market Sales, Chicago | Datadog | Chicago, Illinois, USA |  | 2026-12-01 | [Apply](https://careers.datadoghq.com/detail/8429592/?gh_jid=8429592) |
+| Territory Sales Representative / Restaurant Specialist - Manhattan, NY | spoton | Manhattan, NY | $120k-275k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/spoton/89572e76-0fb4-4677-80ef-890179473c93) |
+| Community Sales Manager | centurycommunitiesinc | Buckeye, AZ; Casa Grande, AZ; Maricopa, AZ; San Tan Valley, AZ ; Scot... |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/centurycommunitiesinc/jobs/4520827009) |
+| Regional Sales Director, Houston | catonetworks | Texas - Houston |  | 2026-12-01 | [Apply](https://www.catonetworks.com/careers/careers-post/5055309101?gh_jid=5055309101) |
+| Area Sales Director Majors, West | catonetworks | San Francisco, California, United States |  | 2026-12-01 | [Apply](https://www.catonetworks.com/careers/careers-post/5055285101?gh_jid=5055285101) |
+| Sales Representative | carolinatitleloansinc | Orangeburg, SC |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/carolinatitleloansinc/jobs/8433624) |
+| Business Development Representative | beyondtrust | Hybrid Atlanta, GA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/beyondtrust/jobs/8402087) |
+| Group Manager, Regional Sales | Carlisle Companies | Philadelphia, Pennsylvania, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Carlisle/3743990017154751) |
+| Founding Account Executive - Japan Enterprises | Lio (formerly askLio) | New York Office |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/lio/350cebd8-7d27-4cf1-98ae-2d87afae521a) |
+| Sales Assistant, Institutional Digital Sales (Hybrid) | Bertelsmann-Jobs | New York, New York (NY), US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164583259) |
+| Sales Team Manager (on-site) | bishenterprises | Giltner, NE, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/bishenterprises/744000164561460) |
+| Sales Team Coordinator / ON-SITE | bishenterprises | Giltner, NE, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/bishenterprises/744000164560931) |
+| Enterprise Account Executive - Life Sciences | appian | Philadelphia, Pennsylvania |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/appian/jobs/8433248) |
+| Business Development Representative | edsights | United States | $85k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/edsights/545d9321-8cf6-43da-b969-3f84696c39d8) |
+| BDR Manager - Relocation to NYC available | dailypay | NYC Headquarters | $100k-140k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/dailypay/87d4897f-98fd-4c83-b050-dd3ad8ea2c2f) |
+| Director of Agency Partnerships | Conveo | New York | $160k-200k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/conveo/71cb7e4f-d76f-49be-96f8-02d08d62201c) |
+| Director of Product Partnerships | Conveo | New York | $160k-200k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/conveo/afe85a00-c5d0-4155-a095-2f2d9ba94137) |
+| Mid-Market Account Executive | clera | San Francisco | $110k-130k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/Clera/055e54e3-d357-4d80-a335-d6bce1fab428) |
+| ClayDR Manager (SDR Manager) | claylabs | New York | $160k-190k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/claylabs/1a9bd842-0804-470d-9450-063fd181fcfa) |
+| Founding Account Executive | candidate fyi | United States | $80k-170k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/candidate.fyi/793eef0d-f2b9-4161-9663-fa70cb587a78) |
+| Regional Sales Leader, Allergan Aesthetics, Northern CA | AbbVie | Sacramento, CA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017151836) |
+| National Sales Director - Ultra-Rare Oncology | AbbVie | Boston, MA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017154497) |
+| National Sales Director - Ultra-Rare Oncology | AbbVie | New York, NY, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017154686) |
 | Sales Representative - Fairfax, County | D.R. Horton | Chantilly, VA, US |  | 2026-12-01 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2605961&lang=en) |
 | Sales Representative - Lake County | D.R. Horton | Davenport, FL, US |  | 2026-12-01 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2605946&lang=en) |
 | Junior Sales Representative - Dothan | D.R. Horton | Montgomery, AL, US |  | 2026-12-01 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2605908&lang=en) |
 | Technical Sales Support | Ralliant | Plainville, CT, United States |  | 2026-12-01 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11272) |
-| Senior Director - Business Development, Financial Crime Solutions | Capitex | New York, New York, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/3D31697752) |
 | Enterprise Account Executive | cohesity | Phoenix Metro Area - Arizona - USA (Remote) |  | 2026-12-01 | [Apply](https://cohesity.wd5.myworkdayjobs.com/en-US/cohesity_careers/job/Phoenix-Metro-Area---Arizona---USA-Remote/Enterprise-Account-Executive_R05243) |
 | Sales Specialist - Proposals | bakerhughes | IN-Tamil Nadu-Coimbatore-SF No 608 Chettipalayam Road, Eachanari Post... |  | 2026-12-01 | [Apply](https://bakerhughes.wd5.myworkdayjobs.com/en-US/bakerhughes/job/IN-Tamil-Nadu-Coimbatore-SF-No-608-Chettipalayam-Road-Eachanari-Post-Consolidation/Sales-Specialist----Proposals_R172322-1) |
 | Business Sales Executive - Medium Business | att | El Segundo, California |  | 2026-12-01 | [Apply](https://att.wd1.myworkdayjobs.com/en-US/attgeneral/job/El-Segundo-California/Business-Sales-Executive---Medium-Business_R-130129) |
@@ -68,19 +151,11 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | VP of Sales and Business Development | Devexperts | New York, NY, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Devexperts/744000164507465) |
 | Senior Director, Claiming & Revenue | City of New York | New York City, NY, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148556) |
 | Business Development Sr. Manager — OneStream Services | bakertilly | 10 Locations |  | 2026-12-01 | [Apply](https://bakertilly.wd5.myworkdayjobs.com/en-US/btcareers/job/USA-NY-New-York-City-66-Hudson-Blvd-E/Business-Development-Sr-Manager---OneStream-Services_JR109196) |
-| Field Sales Representative | att | Tustin, California |  | 2026-12-01 | [Apply](https://att.wd1.myworkdayjobs.com/en-US/attgeneral/job/Tustin-California/Field-Sales-Representative_R-130157) |
-| Field Sales Representative | att | Hawthorne, California |  | 2026-12-01 | [Apply](https://att.wd1.myworkdayjobs.com/en-US/attgeneral/job/Hawthorne-California/Field-Sales-Representative_R-130143) |
 | 2027 SAMI Intern – Adobe Sales Academy BDR | Adobe | 2 Locations |  | 2026-12-01 | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-SAMI-Intern---Adobe-Sales-Academy-BDR_R173029) |
 | Sales Manager | rogerhealthcare | San Francisco Office | $250k-300k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/rogerhealthcare/c3c43687-bb33-4b05-9dff-e29205cf8205) |
-| Salesperson | advanceauto | 3922 Western Blvd, Raleigh, NC 27606 |  | 2026-12-01 | [Apply](https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/3922-Western-Blvd-Raleigh-NC-27606/Salesperson_R-0621133) |
-| Salesperson | advanceauto | 2930 Five Forks Trickum Rd, Lawrenceville, GA 30044 |  | 2026-12-01 | [Apply](https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/2930-Five-Forks-Trickum-Rd-Lawrenceville-GA-30044/Salesperson_R-0621108) |
-| Salesperson | advanceauto | 902 Shrewsbury Commons Ave, Shrewsbury, PA 17361 |  | 2026-12-01 | [Apply](https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/902-Shrewsbury-Commons-Ave-Shrewsbury-PA-17361/Salesperson_R-0621132) |
 | Medium Enterprise / Customer Base / Account Executive - FSI | Workday | USA, IL, Chicago |  | 2026-12-01 | [Apply](https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-IL-Chicago/Medium-Enterprise---Customer-Base---Account-Executive---FSI_JR-0111810) |
 | Sr. Manager Marketplace New Business Development, Sales Operations | Target | 1000 Nicollet Mall, Minneapolis,MN 55403-2542 |  | 2026-12-01 | [Apply](https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Sr-Manager-Marketplace-New-Business-Development--Sales-Operations_R0000482383) |
-| Specialty Sales Executive Team Leader | Target | 800 Broadview Village Sq, Broadview,IL 60155-4887 |  | 2026-12-01 | [Apply](https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/800-Broadview-Village-Sq-BroadviewIL-60155-4887/Specialty-Sales-Executive-Team-Leader_R0000482165) |
-| Executive Team Leader General Merchandise & Food Sales (Assistant Manager Opera... | Target | 68 US Highway 46 W, Hackettstown,NJ 07840-4978 |  | 2026-12-01 | [Apply](https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/68-US-Highway-46-W-HackettstownNJ-07840-4978/Executive-Team-Leader-General-Merchandise---Food-Sales--Assistant-Manager-Operations---Grocery----Hackettstown--NJ_R0000482052) |
 | Sales Team Manager (on-site) | bishenterprises | Giltner, NE, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/bishenterprises/744000164454121) |
-| Sales Team Coordinator / ON-SITE | bishenterprises | Giltner, NE, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/bishenterprises/744000164454979) |
 | Enterprise Account Executive | lumana | State of Florida |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/lumana/975e5512-9cc3-4cec-985f-2a2c37cd08a7) |
 | Enterprise Account Executive, Financial Services | lumana | State of Arizona |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/lumana/2636a762-939d-4b72-8629-a48b96cd37d4) |
 | Senior Account Executive - Canvas - K12 | instructure | United States |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/instructure/6c137bac-50a5-47d7-9811-0b9f55500032) |
@@ -105,14 +180,11 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Vacation Sales Agent- Sports Illustrated Resorts | wynd | Sports Illustrated Chicago |  | 2026-12-01 | [Apply](https://wynd.wd5.myworkdayjobs.com/en-US/external/job/Sports-Illustrated-Chicago/Vacation-Sales-Agent--Sports-Illustrated-Resorts_R-132574) |
 | Dealership Sales Manager | campingworld | Thornburg, VA |  | 2026-12-01 | [Apply](https://campingworld.wd5.myworkdayjobs.com/en-US/jobs/job/Thornburg-VA/Dealership-Sales-Manager_26_09818) |
 | Sr Director - Business Sales | verizon | 2 Locations |  | 2026-12-01 | [Apply](https://verizon.wd12.myworkdayjobs.com/en-US/verizon-careers/job/Temple-Terrace-Florida/Sr-Director---Business-Sales_R-1104413) |
-| Sr Business Sales Account Executive - Field Sales | verizon | Los Angeles, California |  | 2026-12-01 | [Apply](https://verizon.wd12.myworkdayjobs.com/en-US/verizon-careers/job/Los-Angeles-California/Sr-Business-Sales-Account-Executive---Field-Sales_R-1104423) |
 | District Sales Manager - Primary Care Specialty, Fort Myers, FL | amgen | US - Florida - Jacksonville |  | 2026-12-01 | [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/careers/job/US---Florida---Jacksonville/District-Sales-Manager---Primary-Care-Specialty--Fort-Myers--FL_R-262870) |
 | Regional Sales Manager | circlek | Nonstore Nashville, TN |  | 2026-12-01 | [Apply](https://circlek.wd3.myworkdayjobs.com/en-US/circlekstorejobs/job/Nonstore-Nashville-TN/Regional-Sales-Manager_R639943-1) |
 | Firearms Sales Outfitter - Part Time | basspro | Fort Myers, FL |  | 2026-12-01 | [Apply](https://basspro.wd1.myworkdayjobs.com/en-US/careers/job/Fort-Myers-FL/Firearms-Sales-Outfitter---Part-Time_R273600) |
 | Senior Manager, Acquisition Sales - Audience Activation Sales | Walmart | (USA) NY NEW YORK 11582 HOME OFFICE |  | 2026-12-01 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-NY-NEW-YORK-11582-HOME-OFFICE/Senior-Manager--Acquisition-Sales---Audience-Activation-Sales_R-2716798) |
-| Commission Sales - Women's Apparel - Shops at Merrick Park | Nordstrom | Coral Gables, FL |  | 2026-12-01 | [Apply](https://nordstrom.wd501.myworkdayjobs.com/en-US/nordstrom_careers/job/Coral-Gables-FL/Commission-Sales---Women-s-Apparel---Shops-at-Merrick-Park_R-901534) |
-| Seasonal Commission Sales - Men's Sportswear & Designer - Del Amo Fashion Center | Nordstrom | Torrance, CA |  | 2026-12-01 | [Apply](https://nordstrom.wd501.myworkdayjobs.com/en-US/nordstrom_careers/job/Torrance-CA/Seasonal-Commission-Sales---Men-s-Sportswear---Designer---Del-Amo-Fashion-Center_R-901539) |
-| Commission Sales - Women's Apparel - Valley Fair | Nordstrom | San Jose, CA |  | 2026-12-01 | [Apply](https://nordstrom.wd501.myworkdayjobs.com/en-US/nordstrom_careers/job/San-Jose-CA/Commission-Sales---Women-s-Apparel---Valley-Fair_R-901572) |
+| Outside Sales Representative - Greater Austin | windownation | Austin, TX | $120k-200k/yr | 2026-11-30 | [Apply](https://jobs.lever.co/windownation/2031300b-7812-4240-b9cf-222e179a75a6) |
 | Channel Sales Intern (Summer 2027) | Ralliant | Beaverton, OR, United States |  | 2026-11-30 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11305) |
 | Sr Sales Representative - Smart Energy - Midwest U.S. | Honeywell | Danville, KY, United States |  | 2026-11-30 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/162204) |
 | Sr Sales Representative | Honeywell | Hamilton, NJ, United States |  | 2026-11-30 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161649) |
@@ -130,81 +202,9 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Diagnostic Sales Specialist - Manhattan | Hologic | New York, NY, United States |  | 2026-11-30 | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12847) |
 | Account Executive | South Bend | South Bend, IN |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696841) |
 | Sales Trainee | Tilson Homes | Melissa, TX |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696562) |
-| Senior Principal Product GTM Manager (R-20225) | dnb | Florham Park - New Jersey - United States | $178.5k-299.5k/yr | 2026-11-30 | [Apply](https://jobs.lever.co/dnb/727dc2f9-2fbb-44c1-813f-d4060e36113c) |
 | HVAC Residential Territory Sales Manager | VP Supply Corp | East Syracuse, NY |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697904) |
 | National Channel Sr Manager - Ahead (Remote: US) | veeamsoftware | Remote, United States |  | 2026-11-30 | [Apply](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5047459101) |
 | Sales Representative (Legal Sales) | unitedfirm | Austin, TX |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/unitedfirm/jobs/8966347002) |
-| Sales Development Rep Intern (Summer 2027) | Uber Freight | Chicago, IL 60607, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5443920008) |
-| Director of Sales - Midwest Region | loenbro | Cedar Rapids, Iowa, United States; Minneapolis / St. Paul, MN |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/loenbro/jobs/4527745009) |
-| Technical Sales Specialist | flagshippioneeringinc | Cambridge, MA USA |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8955420002?gh_jid=8955420002) |
-| Account Executive (SF Bay Area) | flagshippioneeringinc | San Francisco, CA USA |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8955423002?gh_jid=8955423002) |
-| Account Executive (New England) | flagshippioneeringinc | Cambridge, MA USA |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8955461002?gh_jid=8955461002) |
-| Area Sales Manager - Breast Specialty - LA Metro | axogen | Los Angeles, California, United States |  | 2026-11-30 | [Apply](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8950468002) |
-| Senior Sales Analyst | DeepHealth | Somerville, Massachusetts, United States |  | 2026-11-30 | [Apply](https://deephealth.recruitee.com/o/senior-sales-analyst) |
-| Sales Representative - Spokane, WA | vegaamericas | Technical Sales Representative - Spokane, WA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/vegaamericas/jobs/4732901006) |
-| Strategic Account Executive | Twilio | Remote - US |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8411656) |
-| Territory Account Executive , SMB - Ocean City/Annapolis, MD | Toast | Ocean City, MD |  | 2026-11-30 | [Apply](https://careers.toasttab.com/jobs?gh_jid=8429929) |
-| Bilingual Strategic Cuisines Account Executive (Spanish) - Sacramento, CA | Toast | Sacramento, CA |  | 2026-11-30 | [Apply](https://careers.toasttab.com/jobs?gh_jid=8431257) |
-| Enterprise Account Executive, Travel | stackadapt | United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/stackadapt/jobs/4526699009) |
-| Entry Level Medical Sales Representative | skilledwoundcare | Miami, FL |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8220062003) |
-| Entry Level Medical Sales Representative | skilledwoundcare | Los Angeles, CA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8220001003) |
-| Entry Level Medical Sales Representative | skilledwoundcare | Phoenix, AZ |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8220080003) |
-| Senior Expansion Account Executive | shopmonkey | Hybrid - San Francisco area, California |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/shopmonkey/jobs/8219771003?gh_jid=8219771003) |
-| Senior Manager, Revenue Strategy & Operations | Reddit | New York City, NY |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8417622) |
-| Account Executive- New England | neweratech | Remote |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/neweratech/jobs/8953387002) |
-| Account Executive- Midwest | neweratech | Remote |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/neweratech/jobs/8953181002) |
-| Sales Development Representative (SDR) - Base44 | Wix | Salt Lake City, UT, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Wix2/744000164403959) |
-| Director / VP Sales | linqia | New York, New York, United States |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/linqia/jobs/8966253002?gh_jid=8966253002) |
-| Director / VP Sales | linqia | San Francisco, California, United States |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/linqia/jobs/8966255002?gh_jid=8966255002) |
-| Director / VP Sales | linqia | Chicago, Illinois, United States |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/linqia/jobs/8966251002?gh_jid=8966251002) |
-| LATAM Payments Sales Representative | intermexwiretransfer | Fresno |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/intermexwiretransfer/jobs/4732893006) |
-| Area Sales Manager | intermexwiretransfer | New York |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/intermexwiretransfer/jobs/4731202006) |
-| Business Development Representative | hypr | New York, NY |  | 2026-11-30 | [Apply](https://www.hypr.com/open-positions?gh_jid=8965584002) |
-| Rental Sales Agent | SIXT | Los Angeles, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/SIXT/744000164400539) |
-| Outside Sales Representative | REXEL | Bridgeville, PA, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/REXEL1/744000164398439) |
-| Counter Sales Representative | REXEL | Columbus, OH, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/REXEL1/744000164398822) |
-| Outside Sales Representative | REXEL | Phoenix, AZ, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/REXEL1/744000164410879) |
-| Staff Business Development Specialist | Renesas Electronics | Palm Bay, Florida, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000164411439) |
-| Sales Trainee - Bronx, NY | RedBull | Bronx, New York, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164406685) |
-| Sales Manager | groupon | Dallas (6900 Dallas Parkway) |  | 2026-11-30 | [Apply](https://job-boards.eu.greenhouse.io/groupon/jobs/5032802101) |
-| New Business Account Executive - DoW | GitLab | Remote, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8950024002) |
-| Account Executive | MicroStrategy | Chicago, ILLINOIS, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/MicroStrategy1/744000164412439) |
-| Account Executive | MicroStrategy | Charlotte, North Carolina, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/MicroStrategy1/744000164412509) |
-| H&M Seasonal Sales Advisor - Florida Mall | H&M Group | Orlando, FL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/HMGroup/744000164401659) |
-| H&M Sales Advisor - The Village at Cumberland Park | H&M Group | Tyler, TX, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/HMGroup/744000164406500) |
-| H&M Seasonal Sales Advisor - Fashion Outlets at Niagara Falls | H&M Group | Niagara Falls, NY, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/HMGroup/744000164410069) |
-| Named Core Account Executive-Automotive | Databricks | Atlanta, Georgia; Detroit, Michigan |  | 2026-11-30 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8899912002) |
-| Technical Sales Manager | FortuneBrands | Deerfield, ILLINOIS, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/FortuneBrands/744000164392399) |
-| Virtual Territory Business Manager - West Region - Remote | EVERSANA | Denver, CO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/EVERSANA1/744000164392189) |
-| Regional Sales Manager, Pain - Southwest | collegiumpharma | Dallas, TX |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/collegiumpharma/jobs/4732006006) |
-| Strategic Sales Director- West | cleerlyhealth | Denver, Colorado, United States; Los Angeles, California, United Stat... |  | 2026-11-30 | [Apply](https://cleerly.com/careers-board?gh_jid=6274692004) |
-| Strategic Sales Director- Southeast | cleerlyhealth | Atlanta, Georgia, United States; Charlotte, North Carolina, United St... |  | 2026-11-30 | [Apply](https://cleerly.com/careers-board?gh_jid=6274477004) |
-| Strategic Sales Director- Northeast | cleerlyhealth | Hartford, Connecticut, United States; New York, New York, United Stat... |  | 2026-11-30 | [Apply](https://cleerly.com/careers-board?gh_jid=6274681004) |
-| Senior Manager, Channel Partnerships (VAR & Reseller) | clear | Chicago, Illinois, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/clear/jobs/8431185) |
-| Senior Manager, Channel Partnerships (VAR & Reseller) | clear | Austin, Texas, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/clear/jobs/8431370) |
-| Senior Manager, Interceptor Business Development | chaosindustries | Huntsville, Alabama, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/chaosindustries/jobs/5311338007) |
-| Director, Navy Business Development | chaosindustries | Washington, District of Columbia, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/chaosindustries/jobs/5311332007) |
-| Director, Business Development (Strike) | chaosindustries | Washington, District of Columbia, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/chaosindustries/jobs/5311330007) |
-| Sr. Sales Development Representative | ceros | Remote US |  | 2026-11-30 | [Apply](https://www.ceros.com/jobs?gh_jid=8430815) |
-| Sales Development Representative | ceros | Remote US |  | 2026-11-30 | [Apply](https://www.ceros.com/jobs?gh_jid=8430644) |
-| Territory Sales Manager- OK & Northern TX | CornerstoneBuildingBrandsCareers | Oklahoma City, OK, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/CornerstoneBuildingBrandsCareers/3743990017141016) |
-| Enterprise SDR | catonetworks | USA |  | 2026-11-30 | [Apply](https://www.catonetworks.com/careers/careers-post/5045187101?gh_jid=5045187101) |
-| Business Development Representative (BDR) | Tunnl | DC Metro Area |  | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/tunnl/1fed8724-57d4-4781-911a-72cfdf84455f) |
-| Sales Development Representative Intern (Summer 2027, Menlo Park) | Snowflake | US-CA-Menlo Park | $21-23/hr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/snowflake/238cc719-39fe-4dc6-91b1-0f086c9736af) |
-| Sales Development Representative Intern (Summer 2027, Atlanta) | Snowflake | US-GA-Atlanta | $21-23/hr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/snowflake/5aabf6e6-22e2-43c3-89f7-b3202e2d655b) |
-| Sales Development Intern (Summer 2027, Denver) | Snowflake | US-CO-Denver | $21-23/hr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/snowflake/cb223c52-94cb-49b4-bb7d-bbf60200c751) |
-| Manager, Sales Development | scribe | San Francisco | $200k-250k/yr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/scribe/868bfcfa-8dce-4264-aff9-eeb0dc582f58) |
-| Account Executive | Circle Logistics | Orlando, FL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/CircleLogistics1/3743990017140659) |
-| GTM Enablement Manager | profound | New York, New York | $150k-180k/yr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/Profound/cf8327c9-89e8-45c5-9368-a7118fd887ed) |
-| Prenatal Account Executive | BillionToOne | Northwest Chicago, IL |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/billiontoone/jobs/4759251005) |
-| Prenatal Account Executive | BillionToOne | Northeast Houston, TX |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/billiontoone/jobs/4759255005) |
-| Oncology Account Executive | BillionToOne | New England South |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/billiontoone/jobs/4759319005) |
-| Sales Assistant | avebykormancommunities | Philadelphia, Pennsylvania |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/avebykormancommunities/jobs/4759426005) |
-| Customer Sales Team Lead - Ford | aumovio | Auburn Hills, MI, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000164401389) |
-| Remote Sales Representative - Fintech | Jerry | Orlando, Florida | $19-21/hr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/da1b969f-560d-4a0e-948e-e1e6bb771ab7) |
-| Sales Director | illumio | Remote - US WEST | $184k-221k/yr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/illumio/ea62efd7-183f-4710-bba5-e8b90ea42a69) |
-| Founding Business Development Representative | Flint | San Francisco |  | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/flint/94695d17-5d47-4679-9045-ca9b9df61a74) |
-| Senior Account Executive, Enterprise Digital Native | crusoe | New York, NY - US |  | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/Crusoe/919d39ff-a45a-4cb6-9c4c-1daae9ea06dd) |
 <!-- JOBS_TABLE_END -->
 
 <details>
@@ -236,7 +236,7 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 
 </div>
 
-Install the free JobHacki Chrome extension and sign in with a free JobHacki account to browse all 1.5M+ listings. Keep this list handy for your search.
+Install the free JobHacki Chrome extension and sign in with a free JobHacki account to browse all 1.6M+ listings. Keep this list handy for your search.
 
 ---
 
