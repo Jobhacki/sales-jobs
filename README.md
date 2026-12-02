@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>29,575</h3><sub>open sales jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>29,687</h3><sub>open sales jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-02 08:18 UTC</sub>
+<sub>Snapshot 2026-12-02 12:18 UTC</sub>
 
 </div>
 
@@ -50,12 +50,22 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 
 ## Open jobs
 
-**29,575 open sales jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 08:18 UTC.** Apply links go to the employer's career page or hiring system.
+**29,687 open sales jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 12:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| Ticket Sales Manager | Capitol Broadcasting Company | Zebulon, NC, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=290e1fc8-a28d-477b-b05d-146069c94791&ccId=19000101_000001&jobId=956329&lang=en_US&source=CC2) |
+| Sales Representative-Omaha | D.R. Horton | Omaha, NE, US |  | 2026-12-02 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2604848&lang=en) |
+| 2027 Management & Sales Training Program (Staten Island) | Sherwin-Williams | Staten Island, NY, United States |  | 2026-12-02 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630374) |
+| 2027 Management & Sales Training Program (The Hamptons) | Sherwin-Williams | Southampton, NY, United States |  | 2026-12-02 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630373) |
+| 2027 Management & Sales Training Program (Sacramento) | Sherwin-Williams | Sacramento, CA, United States |  | 2026-12-02 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630372) |
+| Corporate and Leisure Sales Manager | Makeready LLC | Noelle, Nashville, TN, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3eee3616-edb4-4d43-8c71-5a633d0d0022&ccId=19000101_000001&jobId=579021&lang=en_US&source=CC2) |
+| Senior Sales Manager | Makeready LLC | Noelle, Nashville, TN, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3eee3616-edb4-4d43-8c71-5a633d0d0022&ccId=19000101_000001&jobId=579022&lang=en_US&source=CC2) |
+| Sales Development Representative | thunes | Atlanta, Georgia, United States; Miami, Florida, United States; New Y... |  | 2026-12-02 | [Apply](https://www.thunes.com/jobs/8218310003?gh_jid=8218310003) |
+| Account Executive North America (m/f/d) | simscale | United States, Remote |  | 2026-12-02 | [Apply](https://www.simscale.com/jobs/8968222002?gh_jid=8968222002) |
+| Sales Director (M/F) | sesamm | New-York |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/sesamm/jobs/6269967004) |
+| Sales Operations Intern | lucidmotors | Amsterdam, NH |  | 2026-12-02 | [Apply](https://lucidmotors.com/careers/search/5306666007?gh_jid=5306666007) |
+| Account Executive - US - Remote | plumerai | US |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/plumerai/b9a099eb-2296-489f-a6e5-846bdb2cfe04) |
 | Manager, Sales Development | lightfield | HQ: San Francisco | $200k-250k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/Lightfield/73d646ca-adba-4179-a99c-b248f370a510) |
 | Salesperson - Honda of Serramonte | SonicAutomotive | Colma, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/SonicAutomotive/744000164669329) |
 | Sales Manager, Sponsorship & Promotion | Informa Group Plc. | Shawnee, KS, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/InformaGroupPlc/744000164715649) |
@@ -70,17 +80,28 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Business Development Representative | hirehangar | New York, NY | $75k-110k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/hirehangar/00f5a1c0-f8d2-403e-a401-3e6cb27ed405) |
 | Account Executive (GTME - Majors) | claylabs | New York | $300k-350k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/claylabs/2026914a-f098-4bfe-9d86-6537f56e4249) |
 | Enterprise Business Development Representative | aquant | Newton, MA | $55k-60k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/Aquant/7c96e1ce-4f72-4d3d-8b75-d82e8676b8a9) |
+| Senior Manager of Outbound Sales | Parts Town | Addison, IL, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/parts-town/job/oQoaBfwJ) |
+| Inside Sales Manager | Parts Town | Addison, IL, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/parts-town/job/oVoaBfwO) |
+| Sales Representative - Mt. Vernon | D.R. Horton | Kirkland, WA, US |  | 2026-12-01 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2605963&lang=en) |
+| Sales Representative (Houston SE) | D.R. Horton | Richmond, TX, US |  | 2026-12-01 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2604713&lang=en) |
+| Associate Business Development Representative | Intertek | Bozeman, MT, United States |  | 2026-12-01 | [Apply](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16411) |
+| Advanced Specialist, Sales | Pearson | Orlando, FL, United States |  | 2026-12-01 | [Apply](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/25438) |
+| Regional Sales Manager - Eastern Region | NOV | NC, United States |  | 2026-12-01 | [Apply](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/45958) |
+| Enterprise Account Executive, Consumer Services — NetSuite - NA | Oracle | United States |  | 2026-12-01 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352368) |
+| Business Development Director - Corp Plan | Oracle | Nashville, TN, United States |  | 2026-12-01 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352316) |
+| Corporate Account Executive, Consumer Services — NetSuite - WEST | Oracle | Chicago, IL, United States |  | 2026-12-01 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352223) |
+| Inside Sales Representative | Fortinet | Frisco, TX, United States |  | 2026-12-01 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25150) |
+| Regional Sales Director, Named Accounts | Fortinet | New York, NY, United States |  | 2026-12-01 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25147) |
+| Principal LNG Technical Sales Lead | DNV | Houston, TX, United States |  | 2026-12-01 | [Apply](https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8171) |
+| Sr. Partner Manager, GPOs & Strategic / Partnerships | Ottimate | US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/490D524480) |
+| Outside Sales Representative - Jacksonville | windownation | Jacksonville, FL | $120k-200k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/windownation/0db4a827-011a-4e22-b48f-3121ccb6877a) |
+| Outside Sales Representative - Phoenix | tomjames | Phoenix, AZ |  | 2026-12-01 | [Apply](https://jobs.lever.co/tomjames/ef1ee5a2-4ada-4d1c-839e-9d4880ffcbbb) |
+| Outside Sales Professional - Orange County | tomjames | Irvine, CA |  | 2026-12-01 | [Apply](https://jobs.lever.co/tomjames/bc472d68-2015-440d-9b42-459103cdea1b) |
 | Sales Professional - Automotive | Performance Automotive Group | Centerville, OH |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702628) |
 | Sales Representative | Camden Homes LLC | Dallas, TX |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700004) |
-| Business Development and Partnerships Director (Remote) | The Athletic | United States |  | 2026-12-01 | [Apply](https://jobs.lever.co/theathletic/7f7065ef-8cfe-413e-896d-6d156daf0899) |
-| AZ - Inside Sales Representative - Industrial Distribution - Tempe, AZ | sunsrce | Tempe, AZ 85282 |  | 2026-12-01 | [Apply](https://jobs.lever.co/sunsrce/c08a76b1-2248-494d-9b34-f0717ccab741) |
 | Account Executive, Commercial (Oregon/Washington) | purestorage | Remote, Oregon; Remote, Washington |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/purestorage/jobs/8396949) |
 | Account Executive, Commercial (Honolulu) | purestorage | Remote, Hawaii |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/purestorage/jobs/8396789) |
 | Enterprise Sales Director - Southeast (CST or EST) | lively43 | United States - Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/lively43/jobs/6277105004) |
-| Strategic Account Executive - Los Angeles | saviynt | El Segundo, CA | $180k-199.999k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/saviynt/d6131886-0f50-41a4-a9c1-020f847372d4) |
-| Strategic Account Executive - Bay Area | saviynt | San Francisco | $180k-200k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/saviynt/a223c1a0-2f73-45aa-bd37-574796c5de3d) |
-| Enterprise Account Executive - Seattle | saviynt | Seattle | $170k-190k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/saviynt/4f0dd74e-a3e9-44bb-8643-215b723c3f59) |
-| Associate Account Executive - 1099 | economicmodeling | Moscow, ID |  | 2026-12-01 | [Apply](https://jobs.lever.co/economicmodeling/98ae412f-d8be-4653-ab35-9650f81eba57) |
 | Sales Development Representative | Nutanix | Durham, NC, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nutanix/job/orf2Afw2) |
 | AI Sales Specialist | Nutanix | New York, NY, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nutanix/job/oJd7Afwn) |
 | AI Sales Specialist | Nutanix | Chicago, IL, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nutanix/job/oTX8Afwi) |
@@ -184,27 +205,6 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Sales Representative | mississippititleloansinc | Gulfport, MS |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/mississippititleloansinc/jobs/8434946) |
 | Associate Account Executive (Seattle) | metropolis | Seattle, Washington, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/metropolis/jobs/8216163003) |
 | Renewals Account Executive | lendingtree | Charlotte, NC, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/lendingtree/jobs/8434578) |
-| Account Executive, Enterprise & Digital Accounts | The Nielsen Company | Los Angeles or San Francisco, California, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017163736) |
-| Sales Open House! Customer Growth Account Executives - 12/17 | Klaviyo | Boston, MA |  | 2026-12-01 | [Apply](https://www.klaviyo.com/careers/jobs/8221275003?gh_jid=8221275003) |
-| Salesperson - BMW OF CHATTANOOGA | SonicAutomotive | Chattanooga, TN, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/SonicAutomotive/744000164636411) |
-| Motorcycles Sales - Raging Bull Harley Davidson | SonicAutomotive | Durham, NC, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/SonicAutomotive/744000164637409) |
-| Territory Sales Manager | SikaAG | Seattle, WA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/SikaAG/744000164595886) |
-| Rental Sales Agent (Aspen/Pitkin County Airport) | SIXT | Aspen, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/SIXT/744000164625580) |
-| Account Executive (Commercial Lines) | imafinancialgroup | Wichita, KS |  | 2026-12-01 | [Apply](https://imacorp.com/careers/openings/5298370007?gh_jid=5298370007) |
-| Territory Sales Manager - Seattle, WA; Portland, OR | heartflowinc | Seattle, WA; Portland, OR |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6275495004) |
-| Carrier Partnerships Manager | Quadient1 | Dallas, TX, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Quadient1/744000164595479) |
-| Inside Sales Representative | genedx | Remote |  | 2026-12-01 | [Apply](https://genedx.com/careers/openings?gh_jid=4759745005) |
-| Commercial Account Executive | Nexthink | Boston, MA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Nexthink/744000164606499) |
-| Account Executive II (Farmer) | Flexport | San Francisco, California, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8399555) |
-| Deputy Head, B2B Sales | faradayfuture | El Segundo, California, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/faradayfuture/jobs/8221597003) |
-| Sales Director | eplusinc | Manchester, NH |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/eplusinc/jobs/4510191009) |
-| Business Development Manager | Informa Group Plc. | Irving, TX, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/InformaGroupPlc/744000164633769) |
-| Business Development Representative (UK) | cortex | Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/cortex/jobs/5498028008) |
-| Sr. Enterprise Account Executive | vizcom | Remote in the U.S. |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/vizcom/fbeb78c9-2605-491d-affc-d6d58df0c1c0) |
-| Inside Sales Manager / SDR & Commercial AE | vizcom | San Francisco |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/vizcom/b3b18db7-defb-46bb-b7ea-f8a4be89c2be) |
-| Sales Development Representative | vizcom | San Francisco |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/vizcom/8f92e53c-efdc-4e20-a2b9-69d6f29ad13e) |
-| Account Executive, Healthcare | tonal | US, Remote | $100k-150k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/tonal/28a43328-a189-4aaa-86fb-1306a4e18fd3) |
-| Account Executive, Emerging Enterprise | scribe | United States | $250k-300k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/scribe/2c949b31-f3db-440e-9aa3-9cfc1d40585d) |
 <!-- JOBS_TABLE_END -->
 
 <details>
