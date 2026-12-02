@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>27,727</h3><sub>open sales jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>27,857</h3><sub>open sales jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-02 00:18 UTC</sub>
+<sub>Snapshot 2026-12-02 04:18 UTC</sub>
 
 </div>
 
@@ -50,19 +50,44 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 
 ## Open jobs
 
-**27,727 open sales jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 00:18 UTC.** Apply links go to the employer's career page or hiring system.
+**27,857 open sales jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 04:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| RV Buyer and Consignment Salesperson | Campers Inn RV and | Jacksonville, Jacksonville, FL, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a4baf7a-1837-4d5b-a378-2e0865aece76&ccId=19000101_000001&jobId=609530&lang=en_US&source=CC2) |
-| RV Buyer and Consignment Salesperson | Campers Inn RV and | Seffner, FL, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a4baf7a-1837-4d5b-a378-2e0865aece76&ccId=19000101_000001&jobId=609535&lang=en_US&source=CC2) |
-| Global Business Development Intern | API | Houston, TX, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a24f36f-f740-4396-81f5-7319e3dee147&ccId=19000101_000001&jobId=673103&lang=en_US&source=CC2) |
-| Business Development Manager | Community Clinic | Springdale, AR, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=102b6d5e-4045-46b7-a5d5-3dfdcf08d104&ccId=19000101_000001&jobId=635826&lang=en_US&source=CC2) |
+| Salesperson - Honda of Serramonte | SonicAutomotive | Colma, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/SonicAutomotive/744000164669329) |
+| Sales Manager, Sponsorship & Promotion | Informa Group Plc. | Shawnee, KS, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/InformaGroupPlc/744000164715649) |
+| Sales Manager, Sponsorship & Promotion | Informa Group Plc. | Irving, TX, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/InformaGroupPlc/744000164714003) |
+| H&M Full Time Sales Advisor - BLVD Las Vegas | H&M Group | Las Vegas, NV, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/HMGroup/744000164716519) |
+| H&M Sales Advisor - Ross Park Mall | H&M Group | Pittsburgh, PA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/HMGroup/744000164716569) |
+| Sales Manager | versemedical | New York City |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/versemedical/39388ab9-36b1-4b21-ba43-829ef33592db) |
+| Account Executive, Defense & Intelligence Community | strider-technologies | Tysons Corner, VA |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/strider-technologies/876e5e21-c21b-4149-94ca-e86d1b571775) |
+| Enterprise Account Executive - East Coast | opal | New York | $250k-350k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/Opal/601680b4-11ac-45ac-a766-e33498af027b) |
+| Enterprise Account Executive | method | New York, NY |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/method/1b39cac8-e47b-4b3c-b28d-5d27e1390046) |
+| Business Development Representative | hirehangar | San Francisco, CA | $75k-110k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/hirehangar/f99391b9-a919-4332-8e73-29d43f9c3dcc) |
+| Business Development Representative | hirehangar | New York, NY | $75k-110k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/hirehangar/00f5a1c0-f8d2-403e-a401-3e6cb27ed405) |
+| Account Executive (GTME - Majors) | claylabs | New York | $300k-350k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/claylabs/2026914a-f098-4bfe-9d86-6537f56e4249) |
+| Enterprise Business Development Representative | aquant | Newton, MA | $55k-60k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/Aquant/7c96e1ce-4f72-4d3d-8b75-d82e8676b8a9) |
+| Sales Development Representative | Nutanix | Durham, NC, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nutanix/job/orf2Afw2) |
+| AI Sales Specialist | Nutanix | New York, NY, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nutanix/job/oJd7Afwn) |
+| AI Sales Specialist | Nutanix | Chicago, IL, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nutanix/job/oTX8Afwi) |
+| Senior Business Development Manager | Bolt Insight | Wilmington, United States |  | 2026-12-01 | [Apply](https://boltinsight.teamtailor.com/jobs/8821674-senior-business-development-manager) |
+| Counter Sales | ADP employer 1dcb53be | Rehoboth Beach, DE, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1dcb53be-5707-4de3-b388-c3a218a0e2a0&ccId=19000101_000001&jobId=625614&lang=en_US&source=CC2) |
+| Business Development Representative | ICBD | Boca Raton, Florida, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/528171C0FD) |
+| Business Development Representative | ICBD | Fort Lauderdale, Florida, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/C35A2A24E5) |
+| Sales Development Representative | HUNGRY Marketplace | Nashville, Tennessee, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/9C137639B9) |
+| Director Sales Operations | loftfederal | Arvada, Colorado |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/loftfederal/jobs/5497329008) |
+| Regional Sales Director (Mid-Market) - West (California) | lively43 | United States - Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/lively43/jobs/6277095004) |
+| Regional Sales Director (Mid-Market) - Midwest (Chicago) | lively43 | United States - Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/lively43/jobs/6277087004) |
+| Sales Director | fairmarkit | New Jersey |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/fairmarkit/jobs/6277047004) |
+| Sales Director | fairmarkit | Massachusetts, US |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/fairmarkit/jobs/6276958004) |
+| Sales Director | fairmarkit | New Hampshire |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/fairmarkit/jobs/6277051004) |
+| Senior Account Executive - DoD & Intelligence | everbridge | United States |  | 2026-12-01 | [Apply](https://jobs.lever.co/everbridge/6b3e8476-1a46-43bf-a5d0-e65aa37545ae) |
+| Business Development Manager, Mobility & Asset Recovery | bstocksolutions | Hybrid (Boston, MA); Hybrid (HQ - San Francisco, CA) |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/bstocksolutions/jobs/6277035004) |
+| Enterprise Account Executive, Strategic Consulting | alphasense | Remote - United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/alphasense/jobs/8967949002) |
 | Pharma/Healthcare Sales Rep - Jackson | Tris Pharma Inc | Remote Worker - N/A |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700979) |
 | Healthcare/SR Healthcare Sales Rep - Phoenix South | Tris Pharma Inc | Remote Worker - N/A |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701145) |
 | Snowflake Solutions Architect, Pre-Sales | Aimpoint Digital | United States |  | 2026-12-01 | [Apply](https://aimpoint-digital.breezy.hr/p/05a2136ca7ff-snowflake-solutions-architect-pre-sales) |
-| Residential Sales Representative | Broadband | East Peoria, IL, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=19d46ee8-cf27-411b-884f-3ccc0ec92afb&ccId=19000101_000001&jobId=560460&lang=en_US&source=CC2) |
 | Sales Data Associate | Verkada | San Mateo, CA United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5313274007) |
 | Senior Strategic Account Executive | Twilio | Remote - US |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8328586) |
 | Sales Director | triplelift | Chicago, IL, United States |  | 2026-12-01 | [Apply](https://triplelift.com/careers-posts/?gh_jid=8417656) |
@@ -88,7 +113,6 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Industry Solution Director - Asset Performance | c3iot | Houston, Texas, United States |  | 2026-12-01 | [Apply](https://c3.ai/job-description/8967884002?gh_jid=8967884002) |
 | Industry Solution Director - Asset Performance | c3iot | Chicago, Illinois, United States |  | 2026-12-01 | [Apply](https://c3.ai/job-description/8967859002?gh_jid=8967859002) |
 | Sales Director / Lead Community Living Advisor | SpectrumRetirementCommunities | Anthem, AZ, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017171254) |
-| Enterprise Account Executive - Corporate (US West) | Magnet Forensics | Arizona |  | 2026-12-01 | [Apply](https://jobs.lever.co/magnetforensics/62d01701-f8f2-4fa9-b214-b215974d605e) |
 | Business Development Technical Specialist | REXEL | Las Vegas, NV, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/REXEL1/744000164659919) |
 | Counter Sales Representative | REXEL | Centennial, CO, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/REXEL1/744000164659890) |
 | Outside Sales Representative | REXEL | Las Vegas, NV, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/REXEL1/744000164657992) |
@@ -102,8 +126,6 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Endoluminal Sales Representative | Intuitive | Cartersville, GA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164656809) |
 | Endoluminal Sales Representative | Intuitive | Chattanooga, TN, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164656637) |
 | H&M Sales Advisor - The Mall at Robinson | H&M Group | Pittsburgh, PA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/HMGroup/744000164642670) |
-| H&M Sales Advisor - Lynnhaven Mall | H&M Group | Virginia Beach, VA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/HMGroup/744000164643979) |
-| H&M Seasonal Sales Advisor - Peninsula Town Center | H&M Group | Hampton, VA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/HMGroup/744000164644229) |
 | Senior Account Executive - Strategic Sales | Experian | United States, UNITED STATES, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Experian/744000164662959) |
 | Membership Sales Advisors, Sports Club OC | Equinox | Irvine, CA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Equinox/744000164660929) |
 | Lead Development Representative | Weave | Weave - Headquarters (Lehi, UT) |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/weave/7d1dabf3-ae4c-401c-b68b-710148814b31) |
@@ -121,11 +143,8 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Regional Sales Manager, Scaled - Ads Solutions | openai | New York City | $247k-274k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/openai/ee7d7fce-8367-4188-b674-e19fe5992f44) |
 | Sales Enablement | Linear | North America |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/linear/fd11f7df-e689-466b-ba02-4634075b3db8) |
 | Mid-Market Account Executive | hirehangar | San Francisco, CA | $150k-200k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/hirehangar/4f9844c4-e8f8-4ac4-ad38-081b60c52aff) |
-| Enterprise Account Executive | hirehangar | San Francisco, CA | $150k-200k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/hirehangar/f4e6c03a-7b59-4e11-9650-c02a9b9f399f) |
-| Mid-Market Account Executive | hirehangar | New York, NY | $150k-200k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/hirehangar/a5aec386-1915-41e1-8075-5a0f638ffc94) |
 | Sales Manager - SMB | harvey | New York | $280k-320k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/harvey/6be9a875-eb12-4d02-939d-1221f01a711f) |
 | Sales Development Representative Manager | harperinsure | San Francisco | $120k-140k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/harperinsure/8ef28658-18a0-4890-8d2c-b2c05d374775) |
-| Sales Director, Institutional Sales - Prediction and Digital Asset Markets | Crypto.com | Chicago,IL | $225k-300k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/crypto/5b503949-2a41-42b7-9eb2-c503025a83d8) |
 | Frontline Mountain Sales Agent - Winter 26-27 | AspenSkiingCompany | Aspen or Snowmass Village, CO, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000164662809) |
 | Sales Representative | AlphabeInsightInc | Houston, TX, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164644370) |
 | Outside Sales Representative (New York, NY) | Curri | New York, NY | $80k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/curri/76a3ba03-4477-4149-8eaa-015f9d144431) |
@@ -135,7 +154,6 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Premium Sales Coordinator (Crypto.com Arena) | aegworldwide | Los Angeles, CA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/aegworldwide/jobs/8957977002) |
 | Virtual Sales Rep I - Pharma | AbbVie | Austin, TX, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017173546) |
 | Enterprise Account Executive, TOLA | astronomer | Chicago |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/astronomer/eb80dff3-2b57-4084-8866-a1ab86a1e39d) |
-| Business Development Representative - Industrial | cogentanalytics | Grand Rapids, MI | $60k-120k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/cogentanalytics/3ff20765-0bae-4939-a7be-5343479cd2e7) |
 | Enterprise Account Executive | 6sense | United States, Remote |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/6sense/jobs/8413785?gh_jid=8413785) |
 | Senior Business Development Manager, Creator Partnerships | advanced-systems-group | Seattle, Wa | $150k-170k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/advanced-systems-group/4a9a978d-daab-42bd-b8b4-c02059f34488) |
 | Sales Representative | wisconsinautotitleloansinc | Superior, WI |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/wisconsinautotitleloansinc/jobs/8434252) |
@@ -156,6 +174,7 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Field Sales Representative | monsterenergy | USA - Columbus, OH |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/monsterenergy/jobs/4453300009) |
 | Field Sales Representative | monsterenergy | USA - Bowling Green, KY; USA - Elizabethtown, KY; USA - Louisville, K... |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/monsterenergy/jobs/4517691009) |
 | Sales Representative | mississippititleloansinc | Gulfport, MS |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/mississippititleloansinc/jobs/8434946) |
+| Associate Account Executive (Seattle) | metropolis | Seattle, Washington, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/metropolis/jobs/8216163003) |
 | Renewals Account Executive | lendingtree | Charlotte, NC, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/lendingtree/jobs/8434578) |
 | Account Executive, Enterprise & Digital Accounts | The Nielsen Company | Los Angeles or San Francisco, California, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017163736) |
 | Sales Open House! Customer Growth Account Executives - 12/17 | Klaviyo | Boston, MA |  | 2026-12-01 | [Apply](https://www.klaviyo.com/careers/jobs/8221275003?gh_jid=8221275003) |
@@ -172,7 +191,6 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Deputy Head, B2B Sales | faradayfuture | El Segundo, California, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/faradayfuture/jobs/8221597003) |
 | Sales Director | eplusinc | Manchester, NH |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/eplusinc/jobs/4510191009) |
 | Business Development Manager | Informa Group Plc. | Irving, TX, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/InformaGroupPlc/744000164633769) |
-| Business Development Manager - Manufacturing | Informa Group Plc. | Irving, TX, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/InformaGroupPlc/744000164633929) |
 | Business Development Representative (UK) | cortex | Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/cortex/jobs/5498028008) |
 | Sr. Enterprise Account Executive | vizcom | Remote in the U.S. |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/vizcom/fbeb78c9-2605-491d-affc-d6d58df0c1c0) |
 | Inside Sales Manager / SDR & Commercial AE | vizcom | San Francisco |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/vizcom/b3b18db7-defb-46bb-b7ea-f8a4be89c2be) |
@@ -187,24 +205,6 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Director, Sales - Key Accounts | ironcladhq | Remote - US | $370k-440k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/ironcladhq/0de9f52d-1d07-419b-b47e-5c0bca488110) |
 | Account Executive, Data Centers | heron-power | Scotts Valley |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/heron-power/7216ba44-6f86-407b-8f28-fc8f709f66e2) |
 | Account Executive, Utilities | heron-power | Scotts Valley |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/heron-power/15eb02ae-e2f2-482e-8bc6-8c76cd777e52) |
-| Partnership Strategy & Operations, Reseller Partnerships | Anthropic | New York City, NY |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5497274008) |
-| Large Enterprise Account Executive | dandy | USA - Remote | $120k-130k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/dandy/35e063be-97ca-4547-97fa-e3cfe5b4721d) |
-| Enterprise Account Executive | clera | New York | $150k-300k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/Clera/4431e472-51f8-4879-a927-da5fc1216b94) |
-| Civic Data Partnerships Lead/Director | civilgrid | Remote | $121.597k-241.931k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/civilgrid/702a5e89-f063-4fce-8b2e-73610e8002e5) |
-| Enterprise Sales Development Representative | camber | New York, NY | $70k-90k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/camber/e1984dcf-3f07-41ee-bd2e-ba8db22f7312) |
-| Clinical Account Executive - Oncology - Oklahoma City, OK | AbbVie | Oklahoma City, OK, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017158448) |
-| Clinical Account Executive - Multiple Myeloma - Chicago North | AbbVie | Chicago, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017162536) |
-| Senior VP of Sales, Retirement | basiccapital | Remote | $80k-100k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/basiccapital/0059af0c-b851-47af-98fa-554238d69686) |
-| Enterprise Business Development Representative | auror | Auror Denver Office | $70k-80k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/auror/1c799fea-37b2-4fd7-a7c9-50bac8c0742f) |
-| Enterprise Account Executive | Anyscale | New York | $330k-370k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/anyscale/8d05bac8-e6e1-4cf3-b503-35fe081e2809) |
-| Enterprise Account Executive | Anyscale | San Francisco | $330k-370k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/anyscale/77ed4124-b738-4bbb-b5ce-ceeb3ecd62b7) |
-| Sales Trainee | 3dayblindssales | York, PA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/3dayblindssales/jobs/8221277003) |
-| Sales Representative | 3dayblindssales | York, PA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/3dayblindssales/jobs/8221276003) |
-| Account Executive, Commercial - Tampa | zscaler | Remote - Florida, USA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5312523007) |
-| Account Director | vianttechnology | Atlanta, Georgia, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/vianttechnology/jobs/4068929009) |
-| Outside Sales Account Executive | townsquareinteractive | Duluth, MN |  | 2026-12-01 | [Apply](https://careers.townsquareinteractive.com/jobs/?gh_jid=8433371) |
-| Senior Account Executive - Growth | thetradedesk | New York |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/thetradedesk/jobs/5312795007) |
-| Sales Representative | texascartitleandpaydayloanservicesinc | Paris, TX |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/texascartitleandpaydayloanservicesinc/jobs/8433691) |
 <!-- JOBS_TABLE_END -->
 
 <details>
