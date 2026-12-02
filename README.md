@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>27,857</h3><sub>open sales jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>29,575</h3><sub>open sales jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-02 04:18 UTC</sub>
+<sub>Snapshot 2026-12-02 08:18 UTC</sub>
 
 </div>
 
@@ -50,11 +50,13 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 
 ## Open jobs
 
-**27,857 open sales jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 04:18 UTC.** Apply links go to the employer's career page or hiring system.
+**29,575 open sales jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 08:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Ticket Sales Manager | Capitol Broadcasting Company | Zebulon, NC, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=290e1fc8-a28d-477b-b05d-146069c94791&ccId=19000101_000001&jobId=956329&lang=en_US&source=CC2) |
+| Manager, Sales Development | lightfield | HQ: San Francisco | $200k-250k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/Lightfield/73d646ca-adba-4179-a99c-b248f370a510) |
 | Salesperson - Honda of Serramonte | SonicAutomotive | Colma, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/SonicAutomotive/744000164669329) |
 | Sales Manager, Sponsorship & Promotion | Informa Group Plc. | Shawnee, KS, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/InformaGroupPlc/744000164715649) |
 | Sales Manager, Sponsorship & Promotion | Informa Group Plc. | Irving, TX, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/InformaGroupPlc/744000164714003) |
@@ -68,21 +70,27 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Business Development Representative | hirehangar | New York, NY | $75k-110k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/hirehangar/00f5a1c0-f8d2-403e-a401-3e6cb27ed405) |
 | Account Executive (GTME - Majors) | claylabs | New York | $300k-350k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/claylabs/2026914a-f098-4bfe-9d86-6537f56e4249) |
 | Enterprise Business Development Representative | aquant | Newton, MA | $55k-60k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/Aquant/7c96e1ce-4f72-4d3d-8b75-d82e8676b8a9) |
+| Sales Professional - Automotive | Performance Automotive Group | Centerville, OH |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702628) |
+| Sales Representative | Camden Homes LLC | Dallas, TX |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700004) |
+| Business Development and Partnerships Director (Remote) | The Athletic | United States |  | 2026-12-01 | [Apply](https://jobs.lever.co/theathletic/7f7065ef-8cfe-413e-896d-6d156daf0899) |
+| AZ - Inside Sales Representative - Industrial Distribution - Tempe, AZ | sunsrce | Tempe, AZ 85282 |  | 2026-12-01 | [Apply](https://jobs.lever.co/sunsrce/c08a76b1-2248-494d-9b34-f0717ccab741) |
+| Account Executive, Commercial (Oregon/Washington) | purestorage | Remote, Oregon; Remote, Washington |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/purestorage/jobs/8396949) |
+| Account Executive, Commercial (Honolulu) | purestorage | Remote, Hawaii |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/purestorage/jobs/8396789) |
+| Enterprise Sales Director - Southeast (CST or EST) | lively43 | United States - Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/lively43/jobs/6277105004) |
+| Strategic Account Executive - Los Angeles | saviynt | El Segundo, CA | $180k-199.999k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/saviynt/d6131886-0f50-41a4-a9c1-020f847372d4) |
+| Strategic Account Executive - Bay Area | saviynt | San Francisco | $180k-200k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/saviynt/a223c1a0-2f73-45aa-bd37-574796c5de3d) |
+| Enterprise Account Executive - Seattle | saviynt | Seattle | $170k-190k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/saviynt/4f0dd74e-a3e9-44bb-8643-215b723c3f59) |
+| Associate Account Executive - 1099 | economicmodeling | Moscow, ID |  | 2026-12-01 | [Apply](https://jobs.lever.co/economicmodeling/98ae412f-d8be-4653-ab35-9650f81eba57) |
 | Sales Development Representative | Nutanix | Durham, NC, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nutanix/job/orf2Afw2) |
 | AI Sales Specialist | Nutanix | New York, NY, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nutanix/job/oJd7Afwn) |
 | AI Sales Specialist | Nutanix | Chicago, IL, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nutanix/job/oTX8Afwi) |
 | Senior Business Development Manager | Bolt Insight | Wilmington, United States |  | 2026-12-01 | [Apply](https://boltinsight.teamtailor.com/jobs/8821674-senior-business-development-manager) |
-| Counter Sales | ADP employer 1dcb53be | Rehoboth Beach, DE, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1dcb53be-5707-4de3-b388-c3a218a0e2a0&ccId=19000101_000001&jobId=625614&lang=en_US&source=CC2) |
-| Business Development Representative | ICBD | Boca Raton, Florida, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/528171C0FD) |
-| Business Development Representative | ICBD | Fort Lauderdale, Florida, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/C35A2A24E5) |
-| Sales Development Representative | HUNGRY Marketplace | Nashville, Tennessee, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/9C137639B9) |
 | Director Sales Operations | loftfederal | Arvada, Colorado |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/loftfederal/jobs/5497329008) |
 | Regional Sales Director (Mid-Market) - West (California) | lively43 | United States - Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/lively43/jobs/6277095004) |
 | Regional Sales Director (Mid-Market) - Midwest (Chicago) | lively43 | United States - Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/lively43/jobs/6277087004) |
 | Sales Director | fairmarkit | New Jersey |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/fairmarkit/jobs/6277047004) |
 | Sales Director | fairmarkit | Massachusetts, US |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/fairmarkit/jobs/6276958004) |
 | Sales Director | fairmarkit | New Hampshire |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/fairmarkit/jobs/6277051004) |
-| Senior Account Executive - DoD & Intelligence | everbridge | United States |  | 2026-12-01 | [Apply](https://jobs.lever.co/everbridge/6b3e8476-1a46-43bf-a5d0-e65aa37545ae) |
 | Business Development Manager, Mobility & Asset Recovery | bstocksolutions | Hybrid (Boston, MA); Hybrid (HQ - San Francisco, CA) |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/bstocksolutions/jobs/6277035004) |
 | Enterprise Account Executive, Strategic Consulting | alphasense | Remote - United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/alphasense/jobs/8967949002) |
 | Pharma/Healthcare Sales Rep - Jackson | Tris Pharma Inc | Remote Worker - N/A |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700979) |
@@ -197,14 +205,6 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Sales Development Representative | vizcom | San Francisco |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/vizcom/8f92e53c-efdc-4e20-a2b9-69d6f29ad13e) |
 | Account Executive, Healthcare | tonal | US, Remote | $100k-150k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/tonal/28a43328-a189-4aaa-86fb-1306a4e18fd3) |
 | Account Executive, Emerging Enterprise | scribe | United States | $250k-300k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/scribe/2c949b31-f3db-440e-9aa3-9cfc1d40585d) |
-| Entry Level Sales Development Specialist - Springfield, PA | renuity | Springfield, PA |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/renuity/8b1728df-39db-4ce1-8e37-3c3d39113774) |
-| Sales Advisor | polene-paris | Orange County |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/polene-paris/57009268-7968-4490-b8e5-80037df43450) |
-| National Account Partner Manager – Linear Technologies | Bosch Group | Farmington Hills, MI, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164641129) |
-| Business Development Executive - USMC | onebrief | United States / Remote | $150k-170k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/onebrief/238bf866-bef4-4398-8aec-6dbdf3bc6c12) |
-| Business Development Executive - Space Force | onebrief | United States / Remote | $150k-170k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/onebrief/d009228c-00a2-428b-861e-ad798282186a) |
-| Director, Sales - Key Accounts | ironcladhq | Remote - US | $370k-440k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/ironcladhq/0de9f52d-1d07-419b-b47e-5c0bca488110) |
-| Account Executive, Data Centers | heron-power | Scotts Valley |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/heron-power/7216ba44-6f86-407b-8f28-fc8f709f66e2) |
-| Account Executive, Utilities | heron-power | Scotts Valley |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/heron-power/15eb02ae-e2f2-482e-8bc6-8c76cd777e52) |
 <!-- JOBS_TABLE_END -->
 
 <details>
