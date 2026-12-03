@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>29,813</h3><sub>open sales jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>29,304</h3><sub>open sales jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-03 04:19 UTC</sub>
+<sub>Snapshot 2026-12-03 08:19 UTC</sub>
 
 </div>
 
@@ -50,12 +50,16 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 
 ## Open jobs
 
-**29,813 open sales jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 04:19 UTC.** Apply links go to the employer's career page or hiring system.
+**29,304 open sales jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 08:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| Practice Partnership Manager (Dallas) | seven-starling | Dallas, TX |  | 2026-12-03 | [Apply](https://jobs.lever.co/seven-starling/2a9a743d-3010-4116-8386-97bdc684c01f) |
+| Enterprise Business Development Representative (Remote, US) | onemodel | Remote, US |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/onemodel/jobs/5315243007) |
+| Assistant Sales Manager | Informa Group Plc. | New Hyde Park, New York, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/InformaGroupPlc/744000164949249) |
+| Enterprise Account Executive, Digital Native | crusoe | Denver, CO - US |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/Crusoe/90245d13-7d9d-4ccb-b0c7-950e26c14be5) |
+| Account Executive II - Pacific Communications Advertising | AbbVie | Irvine, CA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017207376) |
+| Account Executive | AfterQuery | San Francisco | $150k-300k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/AfterQuery/0af4401f-0b21-404e-b701-2e5f90ae2548) |
 | Counter Sales Representative | REXEL | Hilo, HI, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/REXEL1/744000164916429) |
 | Technical Account Executive | union | Bellevue, WA |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/Union/9335d683-1ba7-400e-84d4-c821da219375) |
 | Director, Government Solutions | picogrid | El Segundo / Washington, D.C. | $175k-225k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/picogrid/6f343f60-c7d1-418c-a86a-9028f5d625ca) |
@@ -64,18 +68,22 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | SDR Leader | composio | sf |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/composio/96505eb4-27d1-4d28-a17a-8eb8a3b413a3) |
 | Director, Revenue Operations (Mid-Market) | commure | Lehi, UT or Remote | $220k-300k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/Commure/bad480db-4ad0-4e77-a5fb-fb19698013c6) |
 | Director, Sales Development (Mid-Market) | commure | Lehi, UT or Remote | $200k-260k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/Commure/5994681f-370e-41cf-b4da-7c10d8903e21) |
+| Revenue Operations Internship (Winter 2027) - Chicago | Teamtailor | Chicago, United States |  | 2026-12-02 | [Apply](https://career.teamtailor.com/jobs/8833785-revenue-operations-internship-winter-2027-chicago) |
+| Sales Manager | The Soap Gal, LLC | Mesa, AZ |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706670) |
+| General Sales Manager | Visionary Automotive | Glendale, AZ |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706704) |
+| Enterprise Account Executive | ActivTrak | Austin, Texas, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/F2B5D6C5E3) |
+| Provider Partnerships Associate (Territory Sales) | usenourish | Richmond, VA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/usenourish/jobs/5497808008) |
+| Event Sales Rep - Kansas City metro (KS & MO) | windownation | Lenexa, KS | $18/hr | 2026-12-02 | [Apply](https://jobs.lever.co/windownation/7122b4f3-249d-4fb8-a26d-74ca13fca1d6) |
+| Event Sales Rep - Indianapolis | windownation | Indianapolis, IN | $18/hr | 2026-12-02 | [Apply](https://jobs.lever.co/windownation/0f4fc8fc-13bb-441d-bea3-5967d49601c2) |
+| Growth & Business Development Lead | txidigital | Chicago |  | 2026-12-02 | [Apply](https://jobs.lever.co/txidigital/68e354f3-88d3-4c42-a331-3768c69a7261) |
 | Business Development Associate – Luxury Motor Coach & Transportation | Adventure Tours LLC | Ronkonkoma, NY |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4705223) |
 | Sales Representative | United Ag & Turf | Mineola, TX |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4703528) |
 | Inside Sales Representative / Existing Customer Accounts | Infinity | Albany, GA |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692893) |
 | Account Development Specialist | Custom Alarm/CCi | Rochester, MN |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704751) |
-| Regional Sales Director (West) | sysdig | Flexible - USA |  | 2026-12-02 | [Apply](https://jobs.lever.co/sysdig/3bb62f3e-4a20-4521-9fb1-0f6c9c34a9a8) |
-| Regional Sales Director (US East) | sysdig | Flexible - USA |  | 2026-12-02 | [Apply](https://jobs.lever.co/sysdig/3e599742-0d36-406f-99bc-02ce0cb634f5) |
 | Sales Development Representative | poka | North & South Carolina |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/poka/jobs/6276409004) |
 | Director, Global Partnership Sales | goldenstate | San Francisco, CA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/goldenstate/jobs/8439870) |
 | Renewal Specialist | fieldwire | United States (Remote) |  | 2026-12-02 | [Apply](https://www.fieldwire.com/job/8959008002?gh_jid=8959008002) |
 | Sales Development Representative | Coursera | United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/coursera/jobs/6276447004) |
-| Account Executive - 1114 | economicmodeling | Moscow, ID |  | 2026-12-02 | [Apply](https://jobs.lever.co/economicmodeling/c3403edf-622e-4013-89ea-b6337e191f7f) |
-| Account Executive - 1114 | economicmodeling | Remote (Work From Home) US |  | 2026-12-02 | [Apply](https://jobs.lever.co/economicmodeling/1718ea23-fc34-4842-8fd0-5c04a1e6bbd9) |
 | Consultant, Business Development | Acumetis | Morrisville, United States |  | 2026-12-02 | [Apply](https://acumetis.teamtailor.com/jobs/8831887-consultant-business-development) |
 | VP of Sales | Corvant | Tampa, FL |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704617) |
 | VP of Sales | Corvant | Grapevine, TX |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704961) |
@@ -197,14 +205,6 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Senior Account Executive | commerceiq | United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/commerceiq/jobs/8203574003) |
 | Inside Sales Representative - Truck Tire | Continental | Fort Mill, SC, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Continental/744000164834694) |
 | Regional Business Development Manager | the-global-talent-co | United States |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/the-global-talent-co/8b35dd5d-c812-4101-9e24-3dfc15040cf6) |
-| District Sales Manager | CornerstoneBuildingBrandsCareers | San Jose, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/CornerstoneBuildingBrandsCareers/3743990017197411) |
-| Outside Sales Representative | CornerstoneBuildingBrandsCareers | Houston, TX, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/CornerstoneBuildingBrandsCareers/3743990017197556) |
-| Showroom Sales Supervisor (full-time) | tonal | Westchester, NY | $23-25/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/tonal/4e521b87-9444-429a-9f29-f2219d2db9f7) |
-| Regional Sales Director | illumio | Utah - Remote | $163k-195k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/illumio/84662d3d-daac-470d-aa8f-5ec1632765a5) |
-| Enterprise Account Executive (BDM), Corporate - North East, USA | ideals | United States |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/ideals/2fa1b6df-7abf-4ce3-8b06-b9ce3b4d1f9a) |
-| Strategic Account Director | Attentive | United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/attentive/jobs/4465321009) |
-| Insurance Sales Representative | farmersd40 | Sara Mirzaei Agency - Woodland Hills |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/farmersd40/efa70121-edce-4397-a3de-f8676c08e9cf) |
-| Senior Account Executive | appdirect | United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/appdirect/jobs/8961979002) |
 <!-- JOBS_TABLE_END -->
 
 <details>
