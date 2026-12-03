@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>29,898</h3><sub>open sales jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>29,813</h3><sub>open sales jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-03 00:19 UTC</sub>
+<sub>Snapshot 2026-12-03 04:19 UTC</sub>
 
 </div>
 
@@ -50,22 +50,41 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 
 ## Open jobs
 
-**29,898 open sales jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 00:19 UTC.** Apply links go to the employer's career page or hiring system.
+**29,813 open sales jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 04:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Practice Partnership Manager (Dallas) | seven-starling | Dallas, TX |  | 2026-12-03 | [Apply](https://jobs.lever.co/seven-starling/2a9a743d-3010-4116-8386-97bdc684c01f) |
+| Counter Sales Representative | REXEL | Hilo, HI, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/REXEL1/744000164916429) |
+| Technical Account Executive | union | Bellevue, WA |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/Union/9335d683-1ba7-400e-84d4-c821da219375) |
+| Director, Government Solutions | picogrid | El Segundo / Washington, D.C. | $175k-225k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/picogrid/6f343f60-c7d1-418c-a86a-9028f5d625ca) |
+| Outside Sales Representative, Dallas | life-space-digital | Dallas |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/life-space-digital/3cf57c6b-f1ce-465c-8890-b5601a052b9f) |
+| Business Development Manager, Dallas | life-space-digital | Dallas |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/life-space-digital/050e75a8-63f9-4573-90d4-0e17610f7f42) |
+| SDR Leader | composio | sf |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/composio/96505eb4-27d1-4d28-a17a-8eb8a3b413a3) |
+| Director, Revenue Operations (Mid-Market) | commure | Lehi, UT or Remote | $220k-300k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/Commure/bad480db-4ad0-4e77-a5fb-fb19698013c6) |
+| Director, Sales Development (Mid-Market) | commure | Lehi, UT or Remote | $200k-260k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/Commure/5994681f-370e-41cf-b4da-7c10d8903e21) |
+| Business Development Associate – Luxury Motor Coach & Transportation | Adventure Tours LLC | Ronkonkoma, NY |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4705223) |
+| Sales Representative | United Ag & Turf | Mineola, TX |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4703528) |
+| Inside Sales Representative / Existing Customer Accounts | Infinity | Albany, GA |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692893) |
+| Account Development Specialist | Custom Alarm/CCi | Rochester, MN |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704751) |
+| Regional Sales Director (West) | sysdig | Flexible - USA |  | 2026-12-02 | [Apply](https://jobs.lever.co/sysdig/3bb62f3e-4a20-4521-9fb1-0f6c9c34a9a8) |
+| Regional Sales Director (US East) | sysdig | Flexible - USA |  | 2026-12-02 | [Apply](https://jobs.lever.co/sysdig/3e599742-0d36-406f-99bc-02ce0cb634f5) |
+| Sales Development Representative | poka | North & South Carolina |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/poka/jobs/6276409004) |
+| Director, Global Partnership Sales | goldenstate | San Francisco, CA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/goldenstate/jobs/8439870) |
+| Renewal Specialist | fieldwire | United States (Remote) |  | 2026-12-02 | [Apply](https://www.fieldwire.com/job/8959008002?gh_jid=8959008002) |
+| Sales Development Representative | Coursera | United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/coursera/jobs/6276447004) |
+| Account Executive - 1114 | economicmodeling | Moscow, ID |  | 2026-12-02 | [Apply](https://jobs.lever.co/economicmodeling/c3403edf-622e-4013-89ea-b6337e191f7f) |
+| Account Executive - 1114 | economicmodeling | Remote (Work From Home) US |  | 2026-12-02 | [Apply](https://jobs.lever.co/economicmodeling/1718ea23-fc34-4842-8fd0-5c04a1e6bbd9) |
 | Consultant, Business Development | Acumetis | Morrisville, United States |  | 2026-12-02 | [Apply](https://acumetis.teamtailor.com/jobs/8831887-consultant-business-development) |
 | VP of Sales | Corvant | Tampa, FL |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704617) |
 | VP of Sales | Corvant | Grapevine, TX |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704961) |
 | VP of Sales | Corvant | Marietta, GA |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704992) |
-| Sales Manager (Tysons Corner) | buckmason | Tysons Corner, VA | $65k-75k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/buckmason/c99f79d3-96a8-4dd1-bf89-4504b1823b90) |
 | Enterprise Account Executive (Southern California - Higher Education) | Verkada | Los Angeles, CA United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5309862007) |
 | Enterprise Account Executive (Houston - Higher Education) | Verkada | Houston, TX United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5309878007) |
 | Enterprise Account Executive (Dallas/Austin - Higher Education) | Verkada | Dallas, TX United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5309874007) |
 | Enterprise Sales Executive | unlimitedtechnology | Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/unlimitedtechnology/jobs/5499125008) |
 | Regional Sales Director, (CBA) | strongpointpartners | Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/strongpointpartners/jobs/5499802008) |
-| Field Sales Representative | quenchwater | Hato Tejas, Bayamon |  | 2026-12-02 | [Apply](https://jobs.lever.co/quenchwater/d0231a3e-b00f-4bbb-8461-ee7d2d7aefdc) |
 | Environmental Solutions Analyst I | res | Florida |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/res/jobs/5489556008) |
 | Director, Mid-Market Sales (Signature Goods) | Reddit | San Francisco, CA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8429757) |
 | Director, Mid-Market Sales (Signature Goods) | Reddit | New York City, NY |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8429663) |
@@ -83,7 +102,6 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Business Development Manager, Dispatch Systems | Wabtec | Washington, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Wabtec/3743990017198456) |
 | Senior Director of Sales | mesh | New York City, NY, San Francisco, CA, Miami, FL |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/mesh/jobs/5499582008) |
 | Inside Sales Representative | Smiths Group | Baton Rouge, LA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000164915929) |
-| Senior Sales Manager | placemakr | 205 Demonbreun Street, Nashville, TN 37201 |  | 2026-12-02 | [Apply](https://jobs.lever.co/placemakr/571b7626-b67b-4538-a837-577230f1f516) |
 | Enterprise Sales Strategic Account Executive (New York City) | Sectigo | New York, NY, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Sectigo/3743990017204276) |
 | Sales Development Rep (PST - Timezone) | RR Donnelley | Portland, OR, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/RRDonnelley/744000164898509) |
 | Sales Development Rep (PST - Timezone) | RR Donnelley | Kent, WA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/RRDonnelley/744000164899568) |
@@ -187,24 +205,6 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Strategic Account Director | Attentive | United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/attentive/jobs/4465321009) |
 | Insurance Sales Representative | farmersd40 | Sara Mirzaei Agency - Woodland Hills |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/farmersd40/efa70121-edce-4397-a3de-f8676c08e9cf) |
 | Senior Account Executive | appdirect | United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/appdirect/jobs/8961979002) |
-| Strategic Account Executive, Telecommunications | Anthropic | San Francisco, CA / New York City, NY |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5498549008) |
-| Strategic Account Executive, Media & Entertainment | Anthropic | San Francisco, CA / New York City, NY |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5498552008) |
-| Sales Development Representative | apartmentiq | Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/apartmentiq/jobs/8438713) |
-| Director, Business Development, Warfighter Systems | Anduril Industries | Costa Mesa, California, United States; Remote; Washington, District o... |  | 2026-12-02 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313517007?gh_jid=5313517007) |
-| Senior Account Executive | coralai | New York City | $150k-220k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/coralai/3ffa8272-0459-4995-ba74-51728931256b) |
-| Account Executive | coralai | New York City | $110k-170k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/coralai/8c284d52-4a46-4f66-90ca-9b3121eb29be) |
-| Team Lead, New Membership Sales | chief | New York |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/Chief/4464bfd7-bc9c-4184-a51b-3ef770105708) |
-| Velocity Account Executive | aircallioinc | New York Office; San Francisco Office |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/aircallioinc/jobs/4530525009) |
-| Clinical Account Executive, Multiple Myeloma - Lexington, KY | AbbVie | Lexington, KY, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017191616) |
-| Product Sales Account Executive | zscaler | Remote - USA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5312433007) |
-| Mid-Market Account Executive / New York | workwize | New York |  | 2026-12-02 | [Apply](https://job-boards.eu.greenhouse.io/workwize/jobs/5057126101) |
-| Enterprise Account Executive / New York | workwize | New York, USA |  | 2026-12-02 | [Apply](https://job-boards.eu.greenhouse.io/workwize/jobs/5045054101) |
-| Account Executive / New York | workwize | New York |  | 2026-12-02 | [Apply](https://job-boards.eu.greenhouse.io/workwize/jobs/5057107101) |
-| Sprinkler Sales | vscfiresecurityinc | Salisbury, Maryland, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5498803008) |
-| Director of Business Development — Lunar Spacecraft | voyagertechnologiesinc | Pittsburgh, PA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4525763009) |
-| Director of Business Development — Lunar Power Systems | voyagertechnologiesinc | Pittsburgh, PA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4525756009) |
-| Outside Sales Representative - Dallas, TX | vegaamericas | Sales Representative - Dallas, TX |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/vegaamericas/jobs/4733318006) |
-| Enterprise Account Executive - Boston (Remote) | unframe | Boston, Massachusetts, United States |  | 2026-12-02 | [Apply](https://job-boards.eu.greenhouse.io/unframe/jobs/5057213101) |
 <!-- JOBS_TABLE_END -->
 
 <details>
