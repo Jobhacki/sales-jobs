@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>29,771</h3><sub>open sales jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-04</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>29,631</h3><sub>open sales jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-04</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-04 08:19 UTC</sub>
+<sub>Snapshot 2026-12-04 12:20 UTC</sub>
 
 </div>
 
@@ -50,12 +50,17 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 
 ## Open jobs
 
-**29,771 open sales jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 08:19 UTC.** Apply links go to the employer's career page or hiring system.
+**29,631 open sales jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 12:20 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| ESPN Milwaukee Digital Account Executive | Good Karma Sports | Milwaukee, WI, US |  | 2026-12-04 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fc5961f7-407a-4cc5-990c-a15241a03d70&ccId=19000101_000001&jobId=969346&lang=en_US&source=CC2) |
+| Enterprise Account Executive - New York | unframe | New York, New York, United States |  | 2026-12-04 | [Apply](https://job-boards.eu.greenhouse.io/unframe/jobs/5058993101) |
+| Revenue Enablement Manager | tines | Boston, MA (Hybrid) |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tines/jobs/6278185004) |
+| Director of Business Development, INDOPACOM | sitrepsllc | Honolulu, HI |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/sitrepsllc/jobs/4534132009) |
+| Sales Director | plume | United States |  | 2026-12-04 | [Apply](https://www.plume.com/career-opportunities/?gh_jid=8968402002) |
+| Senior Vice President, Business Development, CRO (East Coast based) | Ergomed | Raleigh, NC, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Ergomed/744000165222554) |
+| Partners and Alliances Manager | openobserve-careers | United States |  | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/openobserve-careers/739c82a8-7a19-444d-b142-d06df82ecea1) |
 | Sales Team Manager (on-site) | bishenterprises | Giltner, NE, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/bishenterprises/744000165173849) |
 | Sales Team Coordinator / ON-SITE | bishenterprises | Giltner, NE, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/bishenterprises/744000165174049) |
 | Director, International Pricing and Revenue Management | Domino's | Ann Arbor, MI, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000165146310) |
@@ -63,14 +68,26 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Director of Revenue Management | AccorHotel | Boston, MA, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/AccorHotel/744000165158379) |
 | Account Executive, Automat Workforce | Automat | San Francisco | $110k-140k/yr | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/automat/d1acfbc7-6e97-4bef-a57c-87e3a0c45516) |
 | Account Executive, Digital Natives | Factory | San Francisco, CA |  | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/factory/a4703701-8046-49c3-a317-554b35b305d7) |
-| Entry-Level Sales Development Representative - B2B | Huzzle | Fort Lauderdale, Florida, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/2E7A036206) |
-| Strategic Sales Representative | Houzz | California |  | 2026-12-03 | [Apply](https://jobs.lever.co/houzz/55575870-2ae6-419f-ba4f-c194afa48a02) |
+| Sales Representative- Kent County, DE | D.R. Horton | Smyrna, DE, US |  | 2026-12-03 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2606050&lang=en) |
+| North Baldwin - Sales Representative | D.R. Horton | Spanish Fort, AL, US |  | 2026-12-03 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2605571&lang=en) |
+| Sales Representative - Mesquite | D.R. Horton | Henderson, NV, US |  | 2026-12-03 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2606036&lang=en) |
+| Technical Sales Representative - West Florida | Emerson Electric | Tampa, FL, United States |  | 2026-12-03 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014837) |
+| Senior Sales Manager, Industrial | Cummins | Troy, MI, United States |  | 2026-12-03 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2442780) |
+| Territory Sales Manager, Southeast | Fortive | Remote, United States |  | 2026-12-03 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11414) |
+| Senior Territory Sales Manager Northeast | Fortive | Remote, United States |  | 2026-12-03 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11408) |
+| Inside Sales Channel Representative | Fortive | United States |  | 2026-12-03 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11420) |
+| Management & Sales Training Program | Sherwin-Williams | Providence, RI, United States |  | 2026-12-03 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630537) |
+| Sales Representative, Multi-Segment | Sherwin-Williams | Williston, ND, United States |  | 2026-12-03 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630414) |
+| Sales Representative, Multi-Segment - Territory 75Q411 | Sherwin-Williams | Elmira, NY, United States |  | 2026-12-03 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630310) |
+| Executive Sales Representative | NOV | Houston, TX, United States |  | 2026-12-03 | [Apply](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/46084) |
+| Regional Sales Manager | Club Car | Fort Worth, TX, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0b279ef4-70b5-43b5-9b1c-ebf799fd2e4c&ccId=19000101_000001&jobId=955561&lang=en_US&source=CC2) |
+| Regional Sales Manager | Club Car | Austin, TX, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0b279ef4-70b5-43b5-9b1c-ebf799fd2e4c&ccId=19000101_000001&jobId=955565&lang=en_US&source=CC2) |
+| Sr. Manager, Group Sales | Milwaukee Bucks | Milwaukee, WI, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&ccId=19000101_000001&jobId=574963&lang=en_US&source=CC2) |
 | Sales Person | Farmers Home Furniture | PRINCETON, KY |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4708113) |
 | Sales Person | Farmers Home Furniture | CLARKSVILLE, TN |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698431) |
 | Sales Person | Farmers Home Furniture | OZARK, AL |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695360) |
 | Experienced Sales Advisor-BMW of Peabody | Lyon Waugh Auto Group | Peabody, MA |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4707730) |
 | Fiscal Revenue Coordinator Specialist | Kern Regional Center | Bakersfield, CA |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701946) |
-| Sales Representative | breakthru | Stratford CT USA |  | 2026-12-03 | [Apply](https://breakthru.wd5.myworkdayjobs.com/en-US/cdi-careers/job/Stratford-CT-USA/Sales-Representative_R0044728) |
 | Senior Digital Account Specialist | pieinsurance | United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/pieinsurance/jobs/6279746004) |
 | Sr. Director of Sales – Walmart & Target | liquidiv | Bentonville, Arkansas, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/liquidiv/jobs/4533437009) |
 | Account Executive, Upmarket | Lattice | US Remote |  | 2026-12-03 | [Apply](https://lattice.com/job?gh_jid=8969373002) |
@@ -188,23 +205,6 @@ SDRs, account executives and sales leaders, explore a fresh slice of sales jobs 
 | Account Sales Manager | RedBull | Louisville, KY, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000165102719) |
 | Sales Development Representative, San Francisco | hostanalytics | San Francisco |  | 2026-12-03 | [Apply](https://planful.com/jobs/careers-list/?gh_jid=8970767002) |
 | Account Executive - Jacksonville, FL | Quadient1 | Jacksonville, FL, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Quadient1/744000165090409) |
-| Sales Representative | georgiaautopawninc | Union City, GA |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/georgiaautopawninc/jobs/8442700) |
-| Sales Service Specialist | O-I | Perrysburg, OH, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/O-I/744000165112210) |
-| Inside Sales Manager | eventbriteinc | US, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/eventbriteinc/jobs/5316098007) |
-| District Sales Manager | equipmentsharecom | Leetsdale, PA (Advanced Solutions) |  | 2026-12-03 | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8442863) |
-| District Sales Manager | equipmentsharecom | Hartford, CT (Advanced Solutions) |  | 2026-12-03 | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8442754) |
-| Sr. Account Executive, Agency Partnerships | deepintent | Chicago, Illinois |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/deepintent/jobs/6273629004) |
-| Account Executive - Insurance Vertical | Experian | United States, UNITED STATES, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Experian/744000165102789) |
-| Senior Vice President, Business Development, CRO (East Coast based) | Ergomed | Raleigh, NC, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Ergomed/744000165095394) |
-| Business Development Manager, Integrated Solutions | clinicalarchitecture | Indianapolis, Indiana, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/clinicalarchitecture/jobs/5316243007) |
-| Director of National Accounts (Convenience) | cirkul | USA |  | 2026-12-03 | [Apply](https://drinkcirkul.com/pages/careers?gh_jid=5315800007) |
-| Strategic Account Executive | ceros | Remote US |  | 2026-12-03 | [Apply](https://www.ceros.com/jobs?gh_jid=8442999) |
-| Enterprise Account Executive | ceros | Remote US |  | 2026-12-03 | [Apply](https://www.ceros.com/jobs?gh_jid=8442983) |
-| GTM enablement manager | watershed | San Francisco | $147.6k-195k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/Watershed/11a50142-6269-4075-a4eb-035cc18eb333) |
-| Business Development Manager, North America | supercell | Los Angeles |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/supercell/45152463-8178-4018-9386-edcfc78c921d) |
-| Commercial Account Executive | Socket | United States |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/socket/9aaa8a72-afc5-4c09-a8bc-c2ad7705c1b2) |
-| Sales Development Manager - Atlanta | Bosch Group | Atlanta, GA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165116780) |
-| Account Executive (Enterprise) | remarcable-inc | Remote - United States |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/remarcable-inc/5e7fba88-54b6-46f4-8d27-9b01dec9237b) |
 <!-- JOBS_TABLE_END -->
 
 <details>
